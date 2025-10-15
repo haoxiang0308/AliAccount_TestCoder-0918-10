@@ -1,25 +1,46 @@
 ```
-# Compiled files
-*.hi
+# R-specific compiled files
+*.rds
+*.RData
+*.rdata
 *.o
+*.so
+*.dll
 
 # Dependencies
-.cabal-sandbox/
-dist/
-dist-newstyle/
-.stack-work/
+library/
+lib/
+.libs/
 
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
+*.temp
+*.log
 
-# Editors
-.vscode/
-.idea/
-*.swp
+# Environment files
+.Rprofile
+.Renviron
+.Rhistory
+.Rapp.history
 
-# Environment
-.env
-.env.local
-*.env.*
+# Output files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.csv
+*.txt
+*.out
+*.err
+
+# RStudio files
+.Rproj.user/
+.Rproj
+.Rprofile
+.Renviron
+
+# Cache directories
+.cache/
 ```
