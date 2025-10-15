@@ -1,1 +1,28 @@
-Nothing should be ignored based on the provided file changes. The added files (`ibx10bqjs1.vue` and `temp_filename.txt`) are source/config files that should be tracked in version control.
+```
+# Lua build artifacts
+*.lua.bak
+*.luac
+*.out
+
+# Generated output files
+*_output_*.lua
+
+# Dependencies and build directories
+build/
+dist/
+target/
+
+# Environment and temp files
+.env
+.env.local
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
