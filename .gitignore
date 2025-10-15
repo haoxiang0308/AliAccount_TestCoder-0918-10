@@ -1,47 +1,23 @@
-```kotlin
+```
 # Compiled files
-*.class
-*.jar
-*.war
-*.ear
-*.apk
-*.aar
-
-# Build directories
-build/
-.gradle/
-target/
-out/
-dist/
+*.o
+*.obj
+*.out
 
 # Dependencies
-libs/
-lib/
+.gpr/
+obj/
 
-# IDE files
-.idea/
-*.iml
-*.iws
-*.ipr
-.vscode/
-*.swp
-*.swo
-
-# Temp files
-*.tmp
-*.temp
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
-
-# Kotlin-specific
-*.kotlin_metadata
-*.kotlin_built
 ```
