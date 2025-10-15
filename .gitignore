@@ -1,11 +1,12 @@
 ```
-# Dependencies
-.gradle/
-build/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
 # Environment
 .env
@@ -15,4 +16,8 @@ build/
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
