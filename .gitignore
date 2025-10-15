@@ -1,26 +1,33 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-ebin/
-_build/
+# Gradle
+.gradle/
+build/
+dist/
+target/
 
 # Dependencies
-rebar3/
-.erlang.cookie
+lib/
+
+# Compiled files
+*.jar
+*.class
 
 # Logs and temp files
 *.log
 *.tmp
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*~
-
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
