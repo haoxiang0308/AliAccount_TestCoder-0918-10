@@ -1,24 +1,11 @@
 ```
-# Compiled files
-*.class
-*.o
-*.obj
-*.pyc
-*.pyo
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Scala specific
-*.tasty
-*.jar
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+# Configuration files that might contain sensitive data
+*.ini
 
 # Logs and temp files
 *.log
@@ -29,16 +16,31 @@ target/
 .vscode/
 .idea/
 
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
+*.pyc
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
 # System files
 .DS_Store
 Thumbs.db
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Coverage
 coverage/
@@ -64,4 +66,8 @@ htmlcov/
 *.Z
 *.lz
 *.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
