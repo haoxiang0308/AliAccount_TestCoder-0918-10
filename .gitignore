@@ -1,7 +1,5 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
+# PowerShell script backup/swap files
+*.ps1~
+*~
 ```
