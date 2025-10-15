@@ -1,4 +1,38 @@
 ```
-# Compiled and build artifacts
-*.v
+# Scala compiled files
+*.class
+*.jar
+*.scala_bak
+
+# Build artifacts
+target/
+
+# Dependencies
+lib_managed/
+project/project/
+.project
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
 ```
