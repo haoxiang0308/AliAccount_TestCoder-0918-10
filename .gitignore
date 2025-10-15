@@ -1,1 +1,1 @@
-Nothing to ignore - the added file 'adder_4bit.v' is a source code file (Verilog) and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+Nothing needs to be ignored in this case. The only file added is a Ruby source file (.rb), which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes.
