@@ -1,18 +1,5 @@
-```
-# Compiled and build artifacts
-*.pl~
+(todo-list-component.jsx is a source file, so no ignores needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```gitignore
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
