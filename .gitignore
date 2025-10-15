@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for these changes. The added files (create_backup.sh and test_file.txt) are regular source/config files that should be tracked in version control.
+(book.xml is a source/config file, so no ignores needed)
+
+```xml
+
+```
