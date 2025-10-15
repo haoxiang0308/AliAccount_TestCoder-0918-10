@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.m
-```
+(index.js is a source file, so no .gitignore rules needed)
