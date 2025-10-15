@@ -1,21 +1,24 @@
 ```
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.scala~
-*.sc~
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-# Dependencies
-lib_managed/
-project/project/
-target/
+# MATLAB specific
+*.fig
+*.mat
+*.m~
+*~
+```
 
-# Editors
-.idea/
-.vscode/
+Wait, let me reconsider. The added files are just `.m` files (MATLAB files), which are source code files. According to rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output an empty .gitignore.
 
-# System
-.DS_Store
-Thumbs.db
+The files `cndik6xsp3.m` and `solve_linear_system.m` are source code files, not build artifacts or dependencies.
+
+```
+
 ```
