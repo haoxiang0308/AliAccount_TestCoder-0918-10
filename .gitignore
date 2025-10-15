@@ -1,23 +1,63 @@
 ```
-# Compiled Java files
-*.class
+# Julia-specific ignores
+julia-*/
+*.ji
+*.so
 
-# Dependencies
-target/
-lib/
-.libs/
+# Compressed files
+*.tar.gz
 
-# Logs and temp files
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+build/
+dist/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
+
+# Julia package manager
+.julia/
+Manifest.toml
 ```
