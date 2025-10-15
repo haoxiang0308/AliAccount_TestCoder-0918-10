@@ -1,0 +1,23 @@
+/* 旋转动画样式 */
+.spinner {
+  width: 100px;
+  height: 100px;
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #3498db;
+  border-radius: 50%;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* 使用示例：可以将此样式应用于任何元素以实现旋转效果 */
+.rotate-element {
+  animation: rotate 1.5s linear infinite;
+}
