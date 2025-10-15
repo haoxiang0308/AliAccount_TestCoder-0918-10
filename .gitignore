@@ -1,34 +1,4 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.pyc
-*.pyo
-*.pyd
-
-# Build/dist directories
-build/
-dist/
+# Compiled and build artifacts
+*.ex
 ```
