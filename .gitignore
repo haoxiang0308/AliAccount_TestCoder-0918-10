@@ -1,18 +1,23 @@
 ```
-# Temporary shell scripts
-*.sh
-
-# Logs and temp files
+# VBA/Office files
+*.bas
+*.vba
+*.frm
+*.cls
+*.vbp
+*.sln
+*.user
+*.userosscache
+*.suo
+*.vbproj*
+*.vbw*
+*.cache
 *.log
+*.bak
 *.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.
-
-# Editors
-.vscode/
-.idea/
+*.~*
+Thumbs.db
+ehthumbs.db
+*.DS_Store
+.DS_Store
 ```
