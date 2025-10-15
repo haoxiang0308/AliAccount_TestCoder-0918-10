@@ -1,1 +1,54 @@
-(empty)
+```
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.dsr
+
+# Python build artifacts
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Distribution artifacts
+dist/
+build/
+*.egg
+*.egg-info/
+*.whl
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
