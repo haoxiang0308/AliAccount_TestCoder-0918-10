@@ -1,32 +1,5 @@
-```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.swo
-*.swp
+(button-style-7834.css is a source file, so no ignores needed)
 
-# Dependencies
-Pods/
-Carthage/
-build/
-.derivedData/
+```css
 
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
