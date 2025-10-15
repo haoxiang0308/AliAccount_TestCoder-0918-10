@@ -1,14 +1,37 @@
-```
-# R-specific ignores
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rapp.history
-.Rbuildignore
-*~/
-```
+```julia
+# Julia-specific ignores
+*.jl.c
+*.jl.so
+*.jl.dSYM/
+*.jl.o
 
-Wait, let me reconsider. The added files are just R scripts (`barplot_script.r`, `random_plot_12345.r`) which are source code files. These should not be ignored according to rule 7. The file changes contain only source files (.r extension), so following rule 6, I should output nothing.
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
 
+# Dependencies
+.julia/
+deps/
+test/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
