@@ -1,5 +1,23 @@
 ```
-# GitHub Actions workflow files
-.github/workflows/
+# Compiled Java files
+*.class
 
+# Dependencies
+target/
+lib/
+.libs/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
