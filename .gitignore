@@ -1,7 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-```
+Nothing should be ignored based on the provided file changes. The added files (`ibx10bqjs1.vue` and `temp_filename.txt`) are source/config files that should be tracked in version control.
