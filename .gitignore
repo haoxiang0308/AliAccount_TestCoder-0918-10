@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added file 'c3f96598bf8ac492.md' is a markdown file, which is a source/config file and should not be ignored.
