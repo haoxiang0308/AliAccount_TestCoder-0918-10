@@ -1,46 +1,46 @@
 ```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
+# Dart/Flutter
+.dart_tool/
+.dart_tool/**
+*.dart.js
+*.dart.js.map
+*.part.js
+*.part.js.map
+*.sum
+*.untranslatable
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+pubspec.lock
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Build directories
-dist/
-build/
-target/
-*.out
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
