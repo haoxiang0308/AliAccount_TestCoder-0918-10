@@ -1,47 +1,48 @@
-```kotlin
-# Compiled files
-*.class
-*.jar
-*.war
-*.ear
-*.apk
-*.aar
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# Build directories
-build/
-.gradle/
-target/
-out/
-dist/
-
-# Dependencies
-libs/
-lib/
-
-# IDE files
-.idea/
-*.iml
-*.iws
-*.ipr
-.vscode/
-*.swp
-*.swo
-
-# Temp files
-*.tmp
-*.temp
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
-# Kotlin-specific
-*.kotlin_metadata
-*.kotlin_built
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+.eggs/
+.coverage
+htmlcov/
+coverage/
+.mypy_cache/
+.pytest_cache/
+.tox/
+.coverage*
+nosetests.xml
+```
+
+Wait, let me reconsider the input. The added files are:
+- `format_excel_macro.vba` (VBA source file)
+- `fqmx5u2b50.vba` (VBA source file) 
+- `generate_random_vba.py` (Python source file)
+
+These are all source code files (.vba and .py), not build artifacts, dependencies, or temporary files. According to rule #6, if the change list contains ONLY source or config files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
+
+```
+
 ```
