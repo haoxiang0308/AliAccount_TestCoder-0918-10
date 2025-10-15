@@ -1,5 +1,30 @@
-(person.rb is a source file, so no ignores needed)
+```
+# Compiled and build artifacts
+*.fsx~
+*.fsi~
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
 
-```ruby
+# Dependencies
+packages-microsoft-prod.deb
+node_modules/
+.paket/
+packages/
 
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
