@@ -1,22 +1,5 @@
-```
-# Assembly/build artifacts
-*.o
-*.obj
-*.out
-*.asm~
+(index.html is a source file, so no .gitignore content needed)
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+```html
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
