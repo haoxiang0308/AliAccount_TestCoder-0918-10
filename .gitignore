@@ -1,1 +1,27 @@
-Nothing should be ignored based on the provided file changes. The added files (`ibx10bqjs1.vue` and `temp_filename.txt`) are source/config files that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.beam
+*.app
+*.ez
+ebin/
+_build/
+
+# Dependencies
+rebar3/
+erl_crash.dump
+
+# Logs and temp files
+*.log
+*.tmp
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OTP/Rebar specific
+deps/
+lib/
+```
