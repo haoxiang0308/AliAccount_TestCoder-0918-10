@@ -1,5 +1,9 @@
-(book.xml is a source/config file, so no ignores needed)
+```
+# Temporary shell scripts
+*_*.sh
 
-```xml
-
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
