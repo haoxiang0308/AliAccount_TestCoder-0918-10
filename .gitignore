@@ -1,1 +1,48 @@
-(random_page_4567.html is a source file, not a build artifact or temporary file, so it should not be added to .gitignore)
+```
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.jupyter_cache/
+.ipython/
+.jupyter/
+
+# Build artifacts
+dist/
+build/
+target/
+out/
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
+```
