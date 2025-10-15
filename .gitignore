@@ -2,29 +2,26 @@
 # Compiled and build artifacts
 *.swiftmodule
 *.swiftdoc
-*.swo
-*.swp
+*.sib
+*.sib~
+*.bc
+*.o
+*.obj
 
 # Dependencies
-Pods/
-Carthage/
-build/
-.derivedData/
+Packages/
+.build/
+.derived/
+.Packages/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # System files
 .DS_Store
