@@ -1,18 +1,11 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
 # Dependencies
-vendor/
-*.mod
-*.sum
+.gradle/
+build/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
@@ -22,8 +15,4 @@ vendor/
 # Editors
 .vscode/
 .idea/
-
-# Go-specific
-*.test
-*.prof
 ```
