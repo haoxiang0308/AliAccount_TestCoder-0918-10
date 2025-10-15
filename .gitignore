@@ -1,5 +1,28 @@
 ```
-# Generated from file changes
-# No build artifacts, dependencies, or temp files detected in changes
-# Only source/config files present
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+
+# Dependencies
+.Rprofile
+.Rproj.user/
+.Rhistory
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.env
+.env.local
+.env.*
+
+# Editors
+.Rproj
+.Rapp.history
 ```
