@@ -1,1 +1,18 @@
-Nothing to ignore - the added file `mongo_insert_script.py` is a source code file that should be tracked in version control.
+```
+# Temporary shell scripts
+*.sh
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.
+
+# Editors
+.vscode/
+.idea/
+```
