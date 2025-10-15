@@ -2,37 +2,48 @@
 # Compiled and build artifacts
 *.swiftmodule
 *.swiftdoc
+*.sib
+*.sib~
+*.d
 *.o
-*.obj
-*.out
+*.a
+*.dylib
+*.so
+*.bundle
 
 # Dependencies
 Pods/
 Carthage/
-build/
+.swiftlint.yml
+.packages/
+.build/
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+*.xcuserstate
+xcuserdata/
+*.playground
 DerivedData/
+*.moved-aside
+*.xccheckout
+
+# Simulator
+*.app
+*.ipa
+*.dSYM
 
 # Environment
 .env
 .env.local
 .env.
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+# Logs and temp files
+*.log
 *.tmp
+*.swp
 
-# System files
+# System
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 ```
