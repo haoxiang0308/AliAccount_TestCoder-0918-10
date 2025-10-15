@@ -1,1 +1,36 @@
-Nothing should be ignored since the added file 'YkDKZyl4DN.f90' is a source code file (.f90 extension indicates Fortran source code) and there are no build artifacts, dependencies, or temporary files in the changes.
+```bash
+# PowerShell temporary files
+*.tmp
+*.temp
+
+# PowerShell cache and modules
+Modules/
+*.psd1
+*.psm1
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+.swp
+.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+*.bak
+*.backup
+
+# Output files from scripts
+*_info_*.ps1
+```
