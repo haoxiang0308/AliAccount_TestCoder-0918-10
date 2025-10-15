@@ -1,22 +1,16 @@
 ```
-# PowerShell/Windows specific
-*.ps1
-*.psm1
-*.psd1
-Thumbs.db
-Desktop.ini
+# Assembly/build artifacts
+*.o
+*.obj
+*.out
+*.asm~
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
@@ -24,4 +18,5 @@ Desktop.ini
 
 # System files
 .DS_Store
+Thumbs.db
 ```
