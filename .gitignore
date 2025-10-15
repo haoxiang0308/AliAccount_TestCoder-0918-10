@@ -1,46 +1,27 @@
 ```
-# R-specific compiled files
-*.rds
-*.RData
-*.rdata
+# Compiled and build artifacts
 *.o
-*.so
-*.dll
+*.obj
+*.out
+*.asm
+
+# Executables
+test_add
 
 # Dependencies
-library/
-lib/
-.libs/
+__pycache__/
+*.pyc
 
-# Temporary files
-*.tmp
-*.temp
+# Logs and temp files
 *.log
+*.tmp
 
-# Environment files
-.Rprofile
-.Renviron
-.Rhistory
-.Rapp.history
+# Editors
+.vscode/
+.idea/
 
-# Output files
-*.pdf
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-*.csv
-*.txt
-*.out
-*.err
-
-# RStudio files
-.Rproj.user/
-.Rproj
-.Rprofile
-.Renviron
-
-# Cache directories
-.cache/
+# Environment
+.env
+.env.local
+*.env.*
 ```
