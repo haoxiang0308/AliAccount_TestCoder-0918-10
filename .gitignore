@@ -1,47 +1,37 @@
-*.csproj.user
-*.userosscache
-*.sln.docstates
-*.user
-.vs/
-.vscode/
+```
+# R-specific files
+*.Rproj.user/
+.Rhistory
+.RData
+.Rproj
+
+# Compiled files
+*.o
+*.so
+*.dll
+*.dylib
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
-*.obj
-*.exe
-*.dll
-*.pdb
-*.userprefs
-*.cache
-*.db
-*.zip
-*.tar
-*.gz
-*.7z
-*.rar
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-Thumbs.db
-.DS_Store
-desktop.ini
-$RECYCLE.BIN/
-node_modules/
-venv/
-.venv/
-__pycache__/
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-build/
-dist/
-target/
-.gradle/
-.cargo/
-zig-cache/
-zig-out/
-*.env
-*.env.local
+
+# Environment
+.env
+.env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
