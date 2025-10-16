@@ -1,0 +1,13 @@
+/* CSS旋转动画 */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.rotate-element {
+  animation: rotate 2s linear infinite;
+}
