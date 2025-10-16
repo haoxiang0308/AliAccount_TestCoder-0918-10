@@ -1,1 +1,1 @@
-(view_5c210221b8fb2520.py is a regular Python source file, not a build artifact or dependency, so no .gitignore rules are needed)
+Nothing should be ignored in this case, as only a single Python source file (`bxiPUALMIf.py`) was added without any build artifacts, dependencies, or temporary files.
