@@ -1,72 +1,20 @@
-```perl
-# Perl-specific ignores
-*.pl~
-*.plx~
-*.pm~
-*.t~
-core
-*.out
-
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-
-# Dependencies
-lib/
-blib/
-pm_to_blib/
-*.tar.gz
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*~
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
+# Compiled Java files
+*.class
 
-Wait, I need to reconsider. The files added are `.pl` files, which are Perl source files. Looking at the rules again, I should not ignore source code files unless they are clearly generated or sensitive. Since these appear to be regular Perl source files, I should not add Perl-specific ignores for source files.
-
-```perl
-# Compiled and build artifacts
-*.o
-*.obj
-*.so
-*.a
-*.dll
-*.exe
-
-# Dependencies
-lib/
-blib/
-pm_to_blib/
+# Package manager directories
+target/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*~
 
-# Editor/IDE files
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
 ```
