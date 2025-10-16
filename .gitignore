@@ -1,33 +1,37 @@
 ```
-# PHP specific
-*.php~
+# SQL dump files
+*.sql
 
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-composer.lock
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+
+# OS files
 .DS_Store
 Thumbs.db
 
@@ -36,17 +40,22 @@ coverage/
 htmlcov/
 .coverage
 
-# Cache directories
-__pycache__/
+# Python specific
 *.pyc
 *.pyo
+*.pyd
 .Python
 *.so
+*.egg
 
-# Build directories
-build/
-dist/
-*.egg-info/
+# Compiled files
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+*.class
 
 # Compressed files
 *.zip
