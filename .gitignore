@@ -1,21 +1,4 @@
 ```
 # Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.scala~
-*.sc~
-
-# Dependencies
-lib_managed/
-project/project/
-target/
-
-# Editors
-.idea/
-.vscode/
-
-# System
-.DS_Store
-Thumbs.db
+*.ex
 ```
