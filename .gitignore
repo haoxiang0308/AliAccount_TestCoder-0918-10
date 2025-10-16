@@ -1,22 +1,27 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# R build artifacts
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rprofile
+.rprofile
+
+# Images (not ignored since they appear to be output files)
+# scatter_plot_*.png - keeping since these seem to be generated plots
 
 # Dependencies
-*.adb~
+library/
+lib/
+libs/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.Renviron
+.env
+.env.local
 ```
