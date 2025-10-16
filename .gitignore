@@ -1,48 +1,61 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
+# Zig build artifacts and tools
+zig-*/
+nohup.out
+*.txt
 
-# Logs
+# Compressed archives
+*.tar.xz
+
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
 *.swp
-*.swo
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.jupyter_cache/
-.ipython/
-.jupyter/
+# Environment files
+.env
+.env.local
+.env.*
 
-# Build artifacts
-dist/
-build/
-target/
-out/
+# Editor/IDE files
+.vscode/
+.idea/
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Editors
-.vscode/
-.idea/
-*.sublime-project
-*.sublime-workspace
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# System
-.DS_Store
-Thumbs.db
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
+
+# Build directories
+build/
+dist/
+
+# Documentation build outputs
+doc/_build/
+
 ```
