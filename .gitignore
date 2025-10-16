@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes, as they are only Python source files (.py) which are legitimate project files.
+```
+# Compiled and build artifacts
+*.pl~
+
+#Temp files
+*.tmp
+*.swp
+
+#Editor files
+.vscode/
+.idea/
+```
