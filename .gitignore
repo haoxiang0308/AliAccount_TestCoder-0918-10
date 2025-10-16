@@ -1,8 +1,24 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Temp files
+*.tmp
+*.temp
+*.ini
 
-# Preserve the specific YAML file that was added
-!c64ef6a5ebaa8e71.yml
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
