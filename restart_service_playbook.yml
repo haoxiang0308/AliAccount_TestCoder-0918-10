@@ -1,0 +1,21 @@
+---
+- name: Restart Service Playbook
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: restarted
+      notify: Verify service status
+
+    - name: Wait for service to be active
+      wait_for:
+        timeout: 30
+      delegate_to: localhost
+
+  handlers:
+    - name: Verify service status
+      systemd:
+        name: "{{ service_name | default('httpd') }}"
+        state: started
