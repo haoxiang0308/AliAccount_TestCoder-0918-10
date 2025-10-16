@@ -1,1 +1,24 @@
-(lambda_function_2f8a4b1e.py is a source code file, and there are no build artifacts, dependencies, or temp files in the changes)
+```
+# Temporary files and artifacts
+*.tmp
+*.temp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# JSON files that might be temporary
+*.json
+```
