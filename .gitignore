@@ -1,5 +1,4 @@
-(lambda_function_success.py is a source code file, so no .gitignore rules needed)
-
-```python
-
+```
+# Build system
+Makefile.proj
 ```
