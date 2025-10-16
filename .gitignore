@@ -1,29 +1,32 @@
-```
-# Compiled and build artifacts
-*.mex*
-*.o
-*.obj
-*.a
-*.so
-*.dll
-*.exe
-*.out
+```yml
+# Configuration files
+*.yml
+*.yaml
 
-# Dependencies
-matlab/
-octave/
-
-# Logs and temp files
+# Ansible specific
+*.retry
 *.log
+
+# Temporary files
 *.tmp
 *.swp
+*.swo
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Backup files
+*~
+.#*
 ```
