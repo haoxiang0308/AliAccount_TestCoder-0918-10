@@ -1,13 +1,31 @@
 ```
 # Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+.venv/
+venv/
+node_modules/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -18,25 +36,14 @@
 .vscode/
 .idea/
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Dependency directories
-node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-coverage/
-julia-*/
-zig*/
-
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
