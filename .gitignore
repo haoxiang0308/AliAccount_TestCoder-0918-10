@@ -1,10 +1,1 @@
-```
-# Elixir/Erlang compiled files
-*.beam
-*.ez
-ebin/
-_build/
-
-# Dependencies
-deps/
-```
+Nothing should be ignored based on the provided file changes. The only added file is `HelloWorld.java`, which is a source code file and should not be ignored.
