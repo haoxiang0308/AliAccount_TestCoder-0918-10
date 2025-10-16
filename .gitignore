@@ -1,46 +1,24 @@
 ```
 # Compiled and build artifacts
-*.mex*
 *.o
 *.obj
-*.a
-*.so
-*.dll
+*.mod
 *.exe
 
 # Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+build/
+dist/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
-*.swo
 
 # Editors
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
-
 # Environment
 .env
 .env.local
 *.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
-dist/
-build/
-target/
-*.out
 ```
