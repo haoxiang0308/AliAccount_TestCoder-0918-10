@@ -1,37 +1,34 @@
 ```
-# SQL dump files
-*.sql
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Editor files
-.vscode/
-.idea/
-*.swp
-*.swo
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
+.env
+.env.local
+.env.*
 
-# OS files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
 .DS_Store
 Thumbs.db
 
@@ -40,22 +37,32 @@ coverage/
 htmlcov/
 .coverage
 
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
 # Python specific
 *.pyc
+__pycache__/
 *.pyo
 *.pyd
 .Python
 *.so
 *.egg
+*.egg-info/
+.eggs/
 
-# Compiled files
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-*.class
+# Flutter specific
+.dart_tool/
+.packages
+*.g.dart
+*.freezed.dart
+*.config.dart
+build/
+ios/Flutter/.last_build_id
+**/ios/Flutter/.last_build_id
 
 # Compressed files
 *.zip
