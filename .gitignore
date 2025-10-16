@@ -1,9 +1,35 @@
 ```
-# Environment files
+# Erlang/OTP specific ignores
+.eunit/
+.coverage/
+ebin/
+*.beam
+*.app
+*.script
+*.boot
+*.rel
+
+# Dependencies
+rebar3/
+_rebuild/
+_build/
+
+# Logs and temp files
+*.log
+erl_crash.dump
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Configuration files that might contain sensitive data
-*.ini
+# System files
+.DS_Store
+Thumbs.db
 ```

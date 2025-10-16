@@ -1,0 +1,9 @@
+{application, my_app,
+ [
+  {description, "Example OTP Application"},
+  {vsn, "1.0.0"},
+  {registered, [my_app_sup]},
+  {applications, [kernel, stdlib]},
+  {mod, {my_app, []}},
+  {env, []}
+ ]}.
