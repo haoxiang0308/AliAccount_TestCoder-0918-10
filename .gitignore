@@ -1,44 +1,85 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
+*.vcd
+*.vvp
+*.blif
+*.eblif
+*.asc
+*.bit
+*.bin
+*.hex
+*.sof
+*.pof
+*.jic
+*.svf
+*.sdf
+*.sdc
+*.srf
+*.vst
+*.fst
+*.lxt
+*.lx2
+*.lxt2
+*.gtkw
+*.vcd~
+*.dump
+
+# Simulation and synthesis tools
+*.out
 *.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.o
 
-# Dependencies
-.venv/
-venv/
+# Common build directories
+build/
+dist/
+target/
+_output/
+.DS_Store
+Thumbs.db
 
-# Logs and temp files
-*.log
+# Temp files
 *.tmp
+*.temp
+*.log
 *.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
 # Coverage and testing
-.coverage
 coverage/
 htmlcov/
-.pytest_cache/
+.coverage
+*.gcda
+*.gcno
+*.gcov
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+__pycache__/
 .mypy_cache/
-
-# Distribution and build
-dist/
-build/
-target/
+.pytest_cache/
 .gradle/
-
-# System files
-.DS_Store
-Thumbs.db
+.cargo/
+.pip/
+.npm/
+.yarn/
 
 # Compressed files
 *.zip
