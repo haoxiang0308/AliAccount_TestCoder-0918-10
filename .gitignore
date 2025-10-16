@@ -1,63 +1,23 @@
 ```
-# Julia-specific ignores
-julia-*/
-*.ji
-*.so
-
-# Compressed files
-*.tar.gz
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-build/
-dist/
-
 # Compiled files
-*.pyc
-*.class
+*.mex*
 *.o
-*.exe
-*.dll
-*.so
-*.a
 *.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# MATLAB specific
+*.mat
+*.fig
+*.m~
+*~
+```
 
-# Temporary files
-*.tmp
-*.temp
+Wait, let me reconsider this. The files added are `.m` files which are MATLAB source files, not build artifacts. According to rule #6, if the change list contains only source files (like `.m` files), I should output an empty .gitignore.
 
-# Julia package manager
-.julia/
-Manifest.toml
+```
+
 ```
