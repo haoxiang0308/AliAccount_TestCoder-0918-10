@@ -1,44 +1,132 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.css.gz
-*.css.br
-
-# Logs and temp files
+# Compiled files
+*.csproj.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.o
+*.ilk
+*.pdb
+*.ipdb
+*.iobj
+*.ipch
+*.sdf
+*.opendb
+*.opensdf
+*.unuserprefs
+*.cache
+*.dbmdl
+*.dbproj.schemaview
+*.pfx
+*.publishsettings
 *.log
-*.tmp
-*.swp
+*.vspscc
+*.vssscc
+*.svclog
+*.cache
+*.dll
+*.exe
+*.so
+*.dylib
+*.a
+*.lib
+*.out
+*.pyc
+*.pyo
+*.pyd
+*.class
+*.jar
+*.war
+*.ear
+*.hprof
+*.exe
+*.dll
+*.so
+*.o
+*.obj
+*.out
+*.class
+*.jar
+*.war
+*.ear
+*.hprof
+*.pyc
+*.pyo
+*.pyd
+*.cache
+*.dbmdl
+*.dbproj.schemaview
+*.pfx
+*.publishsettings
+*.log
+*.vspscc
+*.vssscc
+*.svclog
+*.cache
+*.ncb
+*.aps
+*.ilk
+*.pdb
+*.ipdb
+*.iobj
+*.ipch
+*.sdf
+*.opendb
+*.opensdf
+*.unuserprefs
+*.userprefs
+*.suo
+*.user
+*.aps
+*.ncb
+*.obj
+*.o
+*.ilk
+*.pdb
+*.ipdb
+*.iobj
+*.ipch
+*.sdf
+*.opendb
+*.opensdf
+*.unuserprefs
 
-# Environment
+# Dependencies
+node_modules/
+venv/
+.venv/
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage and testing
+.env.
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 coverage/
 htmlcov/
 .coverage
-*.coverage
 
-# Dependency directories
-node_modules/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.nyc_output/
-coverage/
-julia-*/
-zig*/
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Compressed files
+# Archives
 *.zip
 *.gz
 *.tar
