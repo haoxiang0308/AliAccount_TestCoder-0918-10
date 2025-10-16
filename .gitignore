@@ -1,46 +1,66 @@
 ```
-# R-specific compiled files
-*.rds
-*.RData
-*.rdata
-*.o
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
 *.so
-*.dll
+
+# Virtual environments
+venv/
+.venv/
+env/
+.ENV
 
 # Dependencies
-library/
-lib/
-.libs/
-
-# Temporary files
-*.tmp
-*.temp
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
 *.log
 
-# Environment files
-.Rprofile
-.Renviron
-.Rhistory
-.Rapp.history
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Output files
-*.pdf
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.svg
-*.csv
-*.txt
-*.out
-*.err
+# System
+.DS_Store
+Thumbs.db
 
-# RStudio files
-.Rproj.user/
-.Rproj
-.Rprofile
-.Renviron
+# Environment
+.env
+.env.local
+*.env.*
 
-# Cache directories
-.cache/
+# Testing
+.pytest_cache/
+.mypy_cache/
+.hypothesis/
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 ```
