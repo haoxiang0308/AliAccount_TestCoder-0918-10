@@ -1,5 +1,4 @@
-(book.xml is a source/config file, so no ignores needed)
-
-```xml
-
+```
+# Binary/compiled files
+*.ex
 ```
