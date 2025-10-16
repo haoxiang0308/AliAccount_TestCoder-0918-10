@@ -1,12 +1,4 @@
 ```
 # Compiled and build artifacts
-*.pl~
-
-#Temp files
-*.tmp
-*.swp
-
-#Editor files
-.vscode/
-.idea/
+*.ex
 ```
