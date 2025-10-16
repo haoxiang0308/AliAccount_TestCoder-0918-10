@@ -1,4 +1,36 @@
 ```
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
+coverage/
+htmlcov/
+
+# Package lock files
+package-lock.json
+yarn.lock
+
 # Python
 __pycache__/
 *.pyc
@@ -7,42 +39,8 @@ __pycache__/
 .Python
 *.so
 
-# Dependencies
-.venv/
-venv/
-env/
-ENV/
-
-# Build artifacts
-build/
-dist/
-*.egg
-*.egg-info/
-.installed.cfg
-*.egg-info/
-
 # Testing
-.coverage
-htmlcov/
-.coverage.*
-.noserc
-.tox/
+*.test.js
+test-*.js
 
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
