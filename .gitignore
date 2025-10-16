@@ -1,1 +1,28 @@
-(filter_closure_752685.groovy)
+```
+# Database files
+*.db
+
+# Temporary Python files
+*.pyc
+__pycache__/
+*.py~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+```
