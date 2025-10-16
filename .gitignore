@@ -1,7 +1,52 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-*.Rproj.user/
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# Temporary and cache files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# R specific
+.Rhistory
+.RData
 .Rproj.user/
+.Ruserdata/
 ```
