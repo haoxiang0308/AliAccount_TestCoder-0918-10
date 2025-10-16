@@ -1,20 +1,11 @@
 ```
-# Build artifacts
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
+# Dependencies
+node_modules/
 
-# Temporary files
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
-
-# Logs
-*.log
 
 # Environment
 .env
@@ -24,8 +15,27 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
 
 # Compressed files
 *.zip
