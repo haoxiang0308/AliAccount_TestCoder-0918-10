@@ -1,18 +1,1 @@
-```
-# Compiled and build artifacts
-*.cr
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-```
+Nothing should be ignored based on the provided file changes. The added file 'db_connect_4286b90b.php' is a PHP source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding ignore rules.
