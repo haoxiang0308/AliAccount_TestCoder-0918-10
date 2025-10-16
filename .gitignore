@@ -1,1 +1,46 @@
-Nothing should be ignored based on the provided file changes. The added files (`ibx10bqjs1.vue` and `temp_filename.txt`) are source/config files that should be tracked in version control.
+```
+# Configuration files
+*.toml
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.julia/
+.zig/
+
+# Build artifacts
+dist/
+build/
+target/
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.class
+
+# Editors
+.vscode/
+.idea/
+
+# System
+.DS_Store
+Thumbs.db
+```
