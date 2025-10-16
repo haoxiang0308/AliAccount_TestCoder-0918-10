@@ -1,23 +1,9 @@
 ```
-# Compiled and build artifacts
-*.swiftmodule
-*.swiftdoc
-*.sib
-*.sil
-*.bc
-*.o
-*.obj
+# GraphQL files
+*.graphql
 
 # Dependencies
-.swift/
-.build/
-Packages/
-DerivedData/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
 
 # Environment
 .env
@@ -27,18 +13,41 @@ DerivedData/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
 .coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.gitattributes
 
-# Package manager
-Package.resolved
+# Build artifacts
+dist/
+build/
+*.egg
+*.egg-info/
+MANIFEST
 ```
