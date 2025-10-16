@@ -1,23 +1,5 @@
-```
-# VBA/Office files
-*.bas
-*.vba
-*.frm
-*.cls
-*.vbp
-*.sln
-*.user
-*.userosscache
-*.suo
-*.vbproj*
-*.vbw*
-*.cache
-*.log
-*.bak
-*.tmp
-*.~*
-Thumbs.db
-ehthumbs.db
-*.DS_Store
-.DS_Store
+(car.dart is a source code file, so no ignores needed)
+
+```dart
+
 ```
