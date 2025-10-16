@@ -1,28 +1,28 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Compiled files
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Logs and temp files
+# MATLAB/Octave specific
+*.mat
+*.fig
 *.log
+
+# Dependencies and build directories
+mex/
+mexw*
+build/
+dist/
+
+# Environment and temp files
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-*.env.*
+*.swo
 
 # Editors
 .vscode/
