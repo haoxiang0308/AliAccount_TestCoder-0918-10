@@ -1,28 +1,5 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
-
-# Dependencies
-rebar3/
-.erlang.mk/
-_build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
+*.mk
+Makefile_content
+random_filename.txt
 ```
