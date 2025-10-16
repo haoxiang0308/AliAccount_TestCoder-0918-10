@@ -1,27 +1,47 @@
 ```
-# Compiled files
-*.mex*
-*.o
-*.obj
-*.dll
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python specific
+*.pyo
+*.pyd
+.Python
 *.so
-*.a
-*.lib
-*.dylib
-*.exe
+*.egg-info/
+dist/
+build/
+*.egg
+*.zip
+*.tar.gz
+*.whl
 
-# MATLAB/Octave specific
-*.mat
-*.fig
-*.m~
+# Backup files
 *~
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
-
-Wait, I need to reconsider. The files `qjvmxpnitw.m` and `sine_wave_script.m` are MATLAB/Octave source files (`.m` extension), which are source code files and should not be ignored. Looking at the rules again:
-
-- Rule #6: If the change list contains ONLY source files (like `.m` files), output an EMPTY .gitignore
-- Rule #7: Never ignore source code unless clearly generated or sensitive
-
-Since both added files are `.m` files (source code), no ignores are needed.
-
-(empty - output nothing)
