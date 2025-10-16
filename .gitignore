@@ -1,1 +1,27 @@
-(empty)
+```
+# Compiled and build artifacts
+*.plc
+*.plx
+*.pmc
+*.p6c
+*.p6l
+*.nqp
+
+# Dependencies
+cpan/
+local/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
