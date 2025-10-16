@@ -1,12 +1,6 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.asm
-
-# Executables
-test_add
+# Compiled files
+*.class
 
 # Dependencies
 __pycache__/
@@ -15,13 +9,14 @@ __pycache__/
 # Logs and temp files
 *.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
+*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
