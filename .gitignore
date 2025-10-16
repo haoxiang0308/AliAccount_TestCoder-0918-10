@@ -1,4 +1,1 @@
-```
-*.tmp
-*.pl
-```
+Nothing should be ignored based on the provided file changes, as they are only Ruby source files (.rb) which are legitimate source code files that should be tracked in version control.
