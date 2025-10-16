@@ -1,19 +1,6 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.a
-*.so
-*.dll
-*.exe
-
-# Dependencies
-build/
-dist/
-lib/
-bin/
+# PowerShell files
+*.ps1
 
 # Logs and temp files
 *.log
@@ -24,7 +11,8 @@ bin/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
