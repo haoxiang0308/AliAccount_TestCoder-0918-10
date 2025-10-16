@@ -1,11 +1,5 @@
-```
-# Temporary files
-*.tmp
-temp_*
+(person_class.rb is a source file, so no ignores needed)
 
-# HTML build artifacts
-*.html
+```ruby
 
-# Logs
-*.log
 ```
