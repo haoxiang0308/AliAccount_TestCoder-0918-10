@@ -1,4 +1,35 @@
 ```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.xdv
+*.pdfsync
+*.nav
+*.snm
+*.vrb
+*.run.xml
+*.bcf
+*.xml
+
+# LaTeX temp files
 *.tmp
-*.pl
+*.backup
+*.bak
+*.orig
+*.rej
 ```
