@@ -1,1 +1,18 @@
-Nothing should be ignored based on the provided file changes, as they are all source/config files (.js and .txt files) without any build artifacts, dependencies, or temporary files.
+```bash
+# Temporary shell scripts
+*.sh~
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+```
