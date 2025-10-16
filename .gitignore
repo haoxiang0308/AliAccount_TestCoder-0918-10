@@ -1,37 +1,23 @@
-```julia
-# Julia-specific ignores
-*.jl.c
-*.jl.so
-*.jl.dSYM/
-*.jl.o
-
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
 # Dependencies
-.julia/
-deps/
-test/
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
-# Logs
-*.log
-
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-.DS_Store
-Thumbs.db
 ```
