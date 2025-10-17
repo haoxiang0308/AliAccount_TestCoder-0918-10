@@ -1,21 +1,30 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Temporary and cache files
-*.tmp
-*.swp
-*.swo
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Configuration backup files
-*~
+# Go-specific
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
 ```
