@@ -1,18 +1,4 @@
 ```
-# Log files
-*.log
-
-# Perl-specific
-*.pl.bak
-*.pl~
-*.tmp
-
-# Backup files
-*~
-.bak
-.backup
-
-# Temporary files
-*.tmp
-*.temp
+# Compiled and build artifacts
+*.fs
 ```
