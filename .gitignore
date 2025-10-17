@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes, as they are only Ruby source files (.rb) which are legitimate source code files that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*.ini
+```
