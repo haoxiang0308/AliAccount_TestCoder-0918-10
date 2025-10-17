@@ -1,75 +1,38 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
+# Kubernetes/Nginx related
+*.yaml
+*.yml
+
+# Build/deployment artifacts
+build/
+dist/
+target/
 
 # Dependencies
-.venv/
+node_modules/
 venv/
+.venv/
+.env
+.env.local
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
+# OS generated
+.DS_Store
+Thumbs.db
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyc
+# Python
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.Python
-*.pyc
-__pycache__/
-*$py.class
-*$py.py
-*$py.pyc
-*$py.pyo
-*$py.so
-*.zip
-*.tar.gz
-*.tar.bz2
-*.egg
-*.egg-info/
-*.dist-info/
-dist/
-build/
-*.egg-info/
-.eggs/
-.installed.cfg
-*.egg-link
-*.egg-cache
-*.py,cover
-*.py,coverages
-.coverage
-.coverage.*
-htmlcov/
-.tox/
-.nox/
-.cover/
-.pytest_cache/
-.hypothesis/
-.DS_Store
-Thumbs.db
 ```
