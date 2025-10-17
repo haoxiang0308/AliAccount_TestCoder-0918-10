@@ -1,24 +1,30 @@
 ```
-# Temporary files and artifacts
-*.tmp
-*.temp
-*.log
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
 
-# Environment files
+# Tests
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
+*.log
 
-# JSON files that might be temporary
-*.json
+# Temp files
+*.tmp
 ```
