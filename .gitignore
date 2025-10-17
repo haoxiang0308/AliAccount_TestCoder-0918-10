@@ -1,33 +1,12 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Memory output files
+memory_output_*.txt
 
-# Dependencies
-.venv/
-venv/
-node_modules/
-
-# Logs and temp files
-*.log
+# Shell script backups/temps (if any)
+*.sh.swp
+*.sh.swo
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
+# Logs
+*.log
 ```
