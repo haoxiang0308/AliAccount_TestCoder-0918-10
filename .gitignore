@@ -1,36 +1,5 @@
-```bash
-# PowerShell temporary files
-*.tmp
-*.temp
-
-# PowerShell cache and modules
-Modules/
-*.psd1
-*.psm1
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*~
-.swp
-.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# Output files from scripts
-*_info_*.ps1
+```
+# Configuration files
+*.yml
+*.yaml
 ```
