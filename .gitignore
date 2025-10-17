@@ -1,27 +1,4 @@
 ```
-# R build artifacts
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-.Rprofile
-.rprofile
-
-# Images (not ignored since they appear to be output files)
-# scatter_plot_*.png - keeping since these seem to be generated plots
-
-# Dependencies
-library/
-lib/
-libs/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.Renviron
-.env
-.env.local
+# Compiled files
+*.m
 ```
