@@ -1,4 +1,1 @@
-```
-# Temporary Docker files
-Dockerfile.*
-```
+Nothing should be ignored in this case. The added files are VBA source files (.vba) which are source code and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
