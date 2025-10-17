@@ -1,5 +1,1 @@
-```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
-```
+Nothing should be ignored based on the provided file changes. The added file 'ful8u9Jm54.lua' is a source code file that should be tracked in version control.
