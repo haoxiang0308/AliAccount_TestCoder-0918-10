@@ -1,0 +1,3 @@
+Point coordinates:
+X: 3.14
+Y: 2.71
