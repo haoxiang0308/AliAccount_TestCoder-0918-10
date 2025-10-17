@@ -1,58 +1,69 @@
 ```
-# CI/CD
-.github/
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-# Compiled files
-*.pyc
-*.class
-*.o
+# Compiled and build artifacts
 *.exe
 *.dll
 *.so
 *.a
 *.obj
 *.out
+obj/
+bin/
+Debug/
+Release/
 
-# Editor/IDE
-.vscode/
-.idea/
+# Dependencies
+packages/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+
+# Logs and temp files
+*.log
+*.tmp
 *.swp
 *.swo
 
-# System
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS generated files
 .DS_Store
 Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
 
-# Compressed files
+# Build results
+dist/
+build/
+target/
+out/
+_output/
+coverage/
+htmlcov/
+.coverage
+
+# Testing
+*.coverage
+coverage.xml
+nosetests.xml
+test-results/
+
+# Compression
 *.zip
 *.gz
 *.tar
