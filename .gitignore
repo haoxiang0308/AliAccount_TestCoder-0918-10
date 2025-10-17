@@ -1,24 +1,9 @@
 ```
-# Temp files
-*.tmp
-*.temp
-*.ini
+# JSON files (if they are generated/config files that change frequently)
+*.json
 
-# Logs
-*.log
+# However, since book_1760684561_4557.json appears to be a data file,
+# and there are no build artifacts, dependencies, or temp files in the changes,
+# the most appropriate action is to output nothing.
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
