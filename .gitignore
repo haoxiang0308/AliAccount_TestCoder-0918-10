@@ -1,1 +1,9 @@
-Nothing should be ignored in this case, as the added file 'vbgstkawcw.rb' appears to be a Ruby source code file, which should be tracked in version control. The file change list contains only a source code file (.rb extension) and no build artifacts, dependencies, or temporary files that would warrant being added to .gitignore.
+```
+#Temp files
+*.tmp
+*.ini
+tmp.*
+
+#Logs
+*.log
+```
