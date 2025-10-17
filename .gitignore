@@ -1,23 +1,4 @@
-```bash
-# Script files that might be temporary or generated
-*.sh~
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Backup files
-*~
-*.bak
-*.backup
-
-# System files
-.DS_Store
-Thumbs.db
+```
+# GraphQL schema files
+*.graphql
 ```
