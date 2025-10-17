@@ -1,12 +1,15 @@
 ```
-# GraphQL schema files
-*.graphql
-!schema.graphql
-!user_schema_*.graphql
-```
-
-Wait, I need to reconsider this. The files being added are GraphQL schema files which appear to be source files, not build artifacts. Following rule #6, if the changes contain only source files and no build artifacts, dependencies, or temp files, I should output nothing.
-
-Since `schema.graphql` and `user_schema_3e795a8c1accfde5.graphql` are source files (GraphQL schema files), no .gitignore content is needed.
-
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
