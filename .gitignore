@@ -1,4 +1,7 @@
 ```
-# GraphQL schema files
-*.graphql
+# SQL query files (if they are generated/temporary)
+*.sql
+
+# If this SQL file is temporary/query cache
+query_*.sql
 ```
