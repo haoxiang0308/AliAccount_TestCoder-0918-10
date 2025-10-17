@@ -1,5 +1,4 @@
 ```
-# GitHub Actions workflow files
-.github/workflows/
-
+# Thrift generated files
+*.thrift
 ```
