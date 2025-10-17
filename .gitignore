@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file `create_random_ps1.sh` is a shell script source file that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration backup files
+*config*.ini
+```
