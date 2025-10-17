@@ -1,5 +1,38 @@
-(car.dart is a source code file, so no ignores needed)
+```crystal
+# Compiled files
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 
-```dart
+# Dependencies
+lib/
+deps/
 
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Crystal-specific
+.crystal/
+.sass-cache/
 ```
