@@ -1,14 +1,13 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.app
-*.appup
-*.rel
+*.o
+*.obj
+*.out
 
 # Dependencies
-rebar3/
-.erlang.mk/
-_build/
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -18,8 +17,6 @@ _build/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
 # Environment
 .env
