@@ -1,54 +1,73 @@
 ```
-# VBA/Office files
-*.vba
-*.bas
-*.cls
-*.frm
-*.vbp
-*.dsr
+# Dependencies
+node_modules/
 
-# Python build artifacts
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
+# Package lock
+package-lock.json
 
-# Logs and temp files
+# Build artifacts
+dist/
+build/
+target/
+
+# Logs
 *.log
-*.tmp
-*.temp
 
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Node.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+jspm_packages/
+*.js.map
+*.mjs.map
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
 *.swp
 *.swo
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Distribution artifacts
-dist/
-build/
-*.egg
-*.egg-info/
-*.whl
-
-# Virtual environments
-venv/
-.venv/
-env/
-.ENV/
-
 # OS generated files
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
