@@ -1,53 +1,20 @@
 ```
-# Compiled Python files
-*.pyc
-__pycache__/
+# PHP compiled files
+*.php~
 
-# Virtual environments
-venv/
-.venv/
-env/
+# Temp files
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # Logs
 *.log
-
-# Temporary files
-*.tmp
-*.swp
-*.swo
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# IDE files
-.vscode/
-.idea/
-*.iml
-
-# OS files
-.DS_Store
-Thumbs.db
-
-# Build artifacts
-dist/
-build/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Dependency directories
-node_modules/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
 ```
