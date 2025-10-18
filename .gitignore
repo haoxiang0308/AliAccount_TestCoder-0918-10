@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The added file 'DOMcAg7W72.scala' is a source code file that should be tracked in version control.
+```
+# Assembly build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
