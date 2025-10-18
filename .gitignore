@@ -1,31 +1,27 @@
 ```
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.rb~
 
 # Dependencies
-.julia/
-deps/build.jl
-
-# Build artifacts
-build/
-dist/
-*.so
-*.dylib
-*.dll
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
