@@ -2,22 +2,10 @@
 # Compiled and build artifacts
 *.pyc
 __pycache__/
-*.o
-*.obj
-*.js.map
-*.min.js
-*.bundle.js
 
 # Dependencies
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Test files
-*.test.js
-test/
-tests/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
@@ -27,15 +15,9 @@ tests/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Coverage
-coverage/
-.nyc_output/
 ```
