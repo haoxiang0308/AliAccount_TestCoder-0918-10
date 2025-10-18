@@ -1,7 +1,33 @@
 ```
-# Temporary files
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.info
+.coverage/
+.julia/
+
+# Dependencies
+.julia/
+deps/build.jl
+
+# Build artifacts
+build/
+dist/
+*.so
+*.dylib
+*.dll
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Docker-related
-Dockerfile.flask_app_*
+# System files
+.DS_Store
+Thumbs.db
 ```
