@@ -1,5 +1,24 @@
-(circle_area.f90 is a source code file, so no ignores are needed)
+```
+# Logs
+*.log
 
-```f90
+# Temp files
+*.tmp
 
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+hs_err_pid*.log
+*point*.txt
 ```
