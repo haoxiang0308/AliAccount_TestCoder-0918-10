@@ -1,12 +1,23 @@
 ```
-#Temp files
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-#Shell scripts backup
-*backup_script_*.sh
+# Environment
+.env
+.env.local
+.env.*
 
-#Logs
-*.log
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
 ```
