@@ -1,0 +1,2 @@
+struct User { name: String, age: u32, }
+fn main() { let user = User { name: String::from("Иван"), age: 35, }; use std::time::{SystemTime, UNIX_EPOCH}; let random_num = SystemTime::now().duration_since(UNIX_EPOCH).expect("Time went backwards").as_secs() as u32; let filename = format!("user_data_{}.txt", random_num); println!("Пользователь: {}, возраст: {}", user.name, user.age); println!("Данные будут сохранены в: {}", filename); }
