@@ -1,25 +1,4 @@
 ```
-# Temporary PHP files
-*.php.swp
-*.php.swo
-
-# Logs and temp files
-*.log
-*.tmp
-*.temp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Configuration files
+*.hcl
 ```
