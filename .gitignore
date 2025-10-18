@@ -1,14 +1,23 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#Nim build artifacts
-*.nim.cfg
-*.nim.cache
-*.o
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
 *.out
-nimcache/
-nimcache-*/
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
 ```
