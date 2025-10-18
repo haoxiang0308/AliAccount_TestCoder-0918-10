@@ -2,24 +2,27 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.mod
-*.exe
+*.out
 
 # Dependencies
-build/
-dist/
+.julia/
+*.jl.c
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Environment
+.env
+.env.local
+.env.
+
 # Editors
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
