@@ -1,38 +1,3 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Dependencies
-.venv/
-venv/
-pip-tools/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Database connection files (if they contain sensitive info)
-*.db
-*.sqlite
-*.sqlite3
-
-# Coverage reports
-.coverage
-coverage/
-htmlcov/
-
-# Python cache
-.pytest_cache/
-.mypy_cache/
+*.nim
 ```
