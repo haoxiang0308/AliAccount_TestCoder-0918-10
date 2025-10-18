@@ -2,36 +2,24 @@
 # Dependencies
 node_modules/
 
-# Package lock file
-package-lock.json
-
-# Environment files
-.env
-.env.local
-.env.*
+# Build outputs
+dist/
+build/
+coverage/
 
 # Logs
 *.log
 
-# Temporary files
-*.tmp
-*.swp
-*.swo
+# Environment
+.env
+.env.local
+.env.
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# IDE files
+# Editors
 .vscode/
 .idea/
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Python specific
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -49,26 +37,26 @@ pip-delete-this-directory.txt
 nosetests.xml
 coverage.xml
 *.cover
+*.log
+.DS_Store
+Thumbs.db
+
+# Compiled and build artifacts
+*.o
+*.obj
 *.out
-*.pid
-*.seed
-*.session
-.hypothesis/
-.pytest_cache/
-.mypy_cache/
+*.exe
+*.dll
+*.so
+*.a
+*.class
 
-# Node.js specific
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-node_modules/
-jspm_packages/
-*.tsbuildinfo
-.nyc_output
-coverage/
-lib-cov
+# Temp files
+*.tmp
+*.swp
+*.swo
 
-# Compression files
+# Compressed files
 *.zip
 *.gz
 *.tar
