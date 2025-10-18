@@ -1,36 +1,5 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
+(date-formatter.pipe.ts is a source file, so no ignores needed)
 
-# Dependencies
-deps/
-test/
+```ts
 
-# Build artifacts
-build/
-dist/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
-*.log
-*.tmp
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
 ```
