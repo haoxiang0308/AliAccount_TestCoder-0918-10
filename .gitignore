@@ -1,28 +1,20 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Erlang-specific
-.eunit/
-.coverage/
-.erlang.cookie
-
-# Dependencies
-.rebar3/
-_assemblies/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.go
+*.thrift.perl
+*.thrift.cpp
+*.thrift.st
+*.thrift.csharp
+*.thrift.sdl
+*.thrift.lean
+*.thrift.html
+*.thrift.md
 ```
