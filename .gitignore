@@ -1,34 +1,27 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.smod
-*.pyc
-*.class
-*.exe
+# Perl compilation artifacts
+*.plc
+*.pmc
+*.al
+*.bs
 *.dll
+*.exe
+*.o
 *.so
 *.a
+*.obj
 *.out
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+lib/
+blib/
+pm_to_blib
+*.tar.gz
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
@@ -38,25 +31,19 @@ target/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
+# Build and distribution
+build/
+dist/
+cover_db/
 *.tar
 *.tgz
+*.zip
+*.gz
 *.bz2
 *.xz
-*.7z
-*.rar
 *.zst
 *.lz4
 *.lzh
