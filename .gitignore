@@ -1,15 +1,11 @@
 ```
 # Compiled and build artifacts
-*.js.map
-*.min.js
-*.bundle.js
+*.o
+*.obj
+*.out
 
 # Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
+vendor/
 
 # Logs and temp files
 *.log
@@ -21,16 +17,7 @@ node_modules/
 .env.local
 .env.*
 
-# Coverage and test
-coverage/
-htmlcov/
-.coverage
-*.coverage
-
-# Distribution
-dist/
-build/
-target/
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
