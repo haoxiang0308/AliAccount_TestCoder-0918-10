@@ -1,0 +1,16 @@
+---
+- name: Restart a service
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Restart service
+      systemd:
+        name: "{{ service_name | default('nginx') }}"
+        state: restarted
+      notify: 
+        - verify service restarted
+
+  handlers:
+    - name: verify service restarted
+      debug:
+        msg: "Service {{ service_name | default('nginx') }} has been restarted successfully"
