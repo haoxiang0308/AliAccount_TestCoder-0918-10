@@ -1,12 +1,7 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# SQL query files - assuming these might be generated
+*.sql
 
-# Output files
-output_*.txt
-
-# Executables
-max_array_element
+# If this is a database project, you might want to be more specific
+# For now, treating as potentially generated content
 ```
