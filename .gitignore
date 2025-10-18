@@ -1,5 +1,31 @@
 ```
-# Zig build artifacts and tools
-zig-*/
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+
+# Dependencies
+.erlang.cookie
+.rebar/
+_rebuild/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Erlang-specific
+ebin/
+deps/
 ```
-zig.tar.xz
