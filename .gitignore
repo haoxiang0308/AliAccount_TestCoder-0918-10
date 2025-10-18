@@ -1,25 +1,41 @@
-```
-# Compiled and build artifacts
+```r
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.RData.save
+*.Rds
+*.rds
+*.Rout
+*.Rout.save
 *.o
-*.obj
-*.out
+*.so
+*.dll
+*.dylib
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+# R dependency directories
+.packrat/
+renv/
+library/
+R/x86_64-pc-linux-gnu-library/
 
-# Logs and temp files
-*.log
+# Plots and generated images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tiff
+*.svg
+
+# Temporary files
 *.tmp
-*.swp
+*.temp
+*~
+.\#*
+\#*\#
 
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-.env.*
+# Environment files
+.Rprofile
+.Renviron
 ```
