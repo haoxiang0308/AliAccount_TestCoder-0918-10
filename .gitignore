@@ -1,13 +1,14 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+lib/
+libs/
+target/
+build/
 
 # Logs and temp files
 *.log
@@ -21,5 +22,5 @@ vendor/
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 ```
