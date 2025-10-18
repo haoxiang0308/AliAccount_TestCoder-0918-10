@@ -1,7 +1,4 @@
 ```
-# Puppet-related ignores
-*.pp~
-
 # Compiled and build artifacts
 *.pyc
 __pycache__/
@@ -37,9 +34,9 @@ venv/
 Thumbs.db
 
 # Coverage
-.coverage
 coverage/
 htmlcov/
+.coverage
 
 # Build directories
 dist/
@@ -48,15 +45,8 @@ target/
 .gradle/
 
 # Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-.Python
-*.egg-info/
-.eggs/
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
