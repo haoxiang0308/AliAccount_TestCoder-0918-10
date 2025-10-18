@@ -1,0 +1,23 @@
+```
+# Assembly/object files
+*.o
+*.obj
+*.out
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
