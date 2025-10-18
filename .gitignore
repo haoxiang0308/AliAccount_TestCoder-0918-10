@@ -1,36 +1,18 @@
 ```
-# Compiled Java/Scala classes
-*.class
+# PowerShell session files
+*.ps1
 
-# Dependencies
-target/
-lib/
-.libs/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+.env.
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System
-.DS_Store
-Thumbs.db
-
-# Temp files
-*.tmp
-*.temp
 ```
