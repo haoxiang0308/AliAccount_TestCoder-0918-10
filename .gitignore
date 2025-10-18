@@ -1,29 +1,7 @@
 ```
-# Compiled and build artifacts
-*.tsbuildinfo
-*.js
-*.js.map
-*.ts.map
-
-# Dependencies
-node_modules/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Build directories
-dist/
-build/
-out/
+# Docker-related
+Dockerfile.flask_app_*
 ```
