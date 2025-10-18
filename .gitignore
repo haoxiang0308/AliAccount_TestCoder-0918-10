@@ -1,5 +1,36 @@
-(random_hello_c2d9e028.go is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
 
-```go
+# Dependencies
+node_modules/
 
+# Editors
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage and test
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Distribution
+dist/
+build/
+target/
+.DS_Store
+Thumbs.db
 ```
