@@ -1,52 +1,20 @@
 ```
-# Prolog compiled files
-*.qlf
-*.pl.bak
-*.pl~
-
-# Common build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies and build directories
-build/
-dist/
-target/
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.gradle/
-.cargo/
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Temporary/Generated files
+*.tmp
 *.swp
 *.swo
-*.tmp
 
-# System files
-.DS_Store
-Thumbs.db
+# Logs
 *.log
 
 # Environment files
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
+# Editors/IDE
+.vscode/
+.idea/
 
 # Compressed files
 *.zip
