@@ -1,15 +1,4 @@
 ```
-# Assembly build artifacts
-*.o
-*.obj
-*.out
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# CI/CD
+.github/workflows/
 ```
