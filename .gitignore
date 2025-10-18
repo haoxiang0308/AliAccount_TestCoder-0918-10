@@ -1,3 +1,1 @@
-(dot_product_subroutine.f is a source file, so no ignores needed)
-
-(empty — output nothing)
+Nothing should be ignored since only a source code file (.ml) was added.
