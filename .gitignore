@@ -1,5 +1,4 @@
-(random_hello_c2d9e028.go is a source file, so no .gitignore rules needed)
-
-```go
-
+```
+# Compiled and build artifacts
+*.css
 ```
