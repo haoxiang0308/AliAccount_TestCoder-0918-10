@@ -1,44 +1,38 @@
 ```
-# Compiled files
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# Ruby specific
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+test/tmp/
+test/version_tmp/
+tmp/
 
-# Build directories
-build/
-dist/
+# Environment variables
+.env
+.env.local
+*.env.*
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
+# Logs
+*.log
+.log
 
-# Editors
+# Temporary files
+*.tmp
+*.temp
+tmp/
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
+# Dependencies
+vendor/bundle/
+node_modules/
 ```
