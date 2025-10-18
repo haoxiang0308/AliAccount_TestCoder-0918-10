@@ -1,1 +1,8 @@
-(EMPTY - no output)
+```
+# CI/CD
+.gitlab-ci.yml
+
+# YAML files
+*.yml
+*.yaml
+```
