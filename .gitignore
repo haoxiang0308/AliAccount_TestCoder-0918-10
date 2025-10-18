@@ -1,21 +1,12 @@
 ```
-# Compiled and build artifacts
-*.ji
-*.o
-*.obj
-*.out
+# Prolog/Perl compiled files
+*.pl~
 
-# Dependencies
-.julia/
-*.jl.cov
-*.jl.mem
-
-# Logs and temp files
-*.log
+# Backup and temp files
+*~
 *.tmp
-*.swp
+*.bak
 
-# Editors
-.julia/config/
-.julia/logs/
+# Logs
+*.log
 ```
