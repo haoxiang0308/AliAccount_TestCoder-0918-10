@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added file 'szmrlhwz48.py' is a source code file that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+.env.*
+
+# Temporary and generated files
+*.tmp
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependency directories
+node_modules/
+venv/
+.venv/
+```
