@@ -1,4 +1,44 @@
+```julia
+# Compiled and build artifacts
+*.ji
+*.o
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.julia/
+deps/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.gcda
+*.gcno
+
+# System files
+.DS_Store
+Thumbs.db
 ```
-# Thrift files
-*.thrift
-```
+
+Wait, let me reconsider this. The added files are just Julia source files (.jl), and there are no build artifacts, dependency directories, or other files that need to be ignored in the change list. The current .gitignore is empty and there are no artifacts to ignore.
+
+(empty — output nothing)
