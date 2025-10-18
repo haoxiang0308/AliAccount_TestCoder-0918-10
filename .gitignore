@@ -1,10 +1,32 @@
 ```
-# R plots and output files
-*.pdf
-*.png
+# Dart/Flutter
+.dart_tool/
+.dart_tool/
+.packages
+*.dart.js
+*.dart.js.map
+build/
+*.uncheck
+*.g.dart
 
-# R temporary files
-*.Rhistory
-*.RData
-.Rproj.user/
+# Dependencies
+pubspec.lock
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
