@@ -1,0 +1,1 @@
+/* Rotation Animation CSS */\n\n.rotate-element {\n  width: 100px;\n  height: 100px;\n  background-color: #3498db;\n  animation: rotateAnimation 2s linear infinite;\n}\n\n@keyframes rotateAnimation {\n  from {\n    transform: rotate(0deg);\n  }\n  to {\n    transform: rotate(360deg);\n  }\n}
