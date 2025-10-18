@@ -1,36 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+The file `"controller_$(openssl` appears to be a malformed or potentially malicious filename that includes command substitution syntax, which should not be tracked in version control. However, since this appears to be a single anomalous file rather than a pattern of build artifacts, dependencies, or temporary files that would benefit from a general ignore rule, and there are no clear patterns of files that should be systematically ignored based on common development practices, no comprehensive ignore rules are warranted.
 
-# Output files
-swap_output_*.txt
+The second file `controller_76c67bfe30dc54a2.cs` appears to be a C# source file that should be tracked in version control.
 
-# Dependencies
-# (no dependency directories detected in changes)
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-```
+Given the nature of the file changes, no standard ignore patterns apply.
