@@ -1,12 +1,3 @@
-```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+(restart-service-playbook.yml is a source/config file, and there are no build artifacts, dependencies, or temp files in the changes)
 
-# Temp files
-*.tmp
-*.temp
-
-# Logs
-*.log
-```
+(empty — output nothing)
