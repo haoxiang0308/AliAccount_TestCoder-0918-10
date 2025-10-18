@@ -1,43 +1,33 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.fsx
+*.fsi
+*.exe
+*.dll
+*.so
 *.o
 *.obj
+*.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
+.paket/
+.packages/
+bin/
+obj/
+out/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python specific
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# Build directories
-dist/
-build/
-target/
+# Other common ignores
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
 ```
