@@ -1,34 +1,27 @@
 ```
-# LaTeX auxiliary files
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
 *.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fdb_latexmk
-*.fls
-*.xdv
-*.run.xml
-*.bcf
-*.synctex(busy)
 
-# Temporary files
+# Dependencies and build directories
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
-*.bak
-*.backup
+*.swp
+*.swo
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -37,4 +30,9 @@
 # System files
 .DS_Store
 Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
