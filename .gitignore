@@ -1,8 +1,12 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Compiled and build artifacts
+*.r
 
-# Temp files
+# Logs and temp files
 *.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```
