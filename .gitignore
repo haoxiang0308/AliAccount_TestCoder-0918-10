@@ -1,5 +1,38 @@
-(random_hello_c2d9e028.go is a source file, so no .gitignore rules needed)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.bin
+*.hex
+*.vcd
+*.fst
+*.log
 
-```go
+# Dependencies
+*.lib
+*.a
+*.so
+*.dll
 
+# Editors
+.vim/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
+*~
+.DS_Store
+Thumbs.db
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.vvp
+*.ghw
+*.vcd
+*.fst
+*.log
 ```
