@@ -1,34 +1,26 @@
 ```
 # Compiled and build artifacts
+*.class
 *.o
 *.obj
-*.out
-
-# Output files
-swap_output_*.txt
 
 # Dependencies
-# (no dependency directories detected in changes)
+*.jar
+target/
 
 # Logs and temp files
 *.log
 *.tmp
-
-# Editors
-.vscode/
-.idea/
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-.mypy_cache/
-.pytest_cache/
+# Editors
+.vscode/
+.idea/
 
 # OS generated files
 .DS_Store
