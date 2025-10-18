@@ -1,11 +1,32 @@
 ```
-# Temp files
-*.tmp
-tmp.*
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
+*.chi
+*.chs
 
-# Ruby specific
-*.rb~
+# Dependencies
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+cabal-dev/
+*.cabal/packages/
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Environment
+.env
+.env.local
+.env.*
 ```
