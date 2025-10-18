@@ -1,15 +1,23 @@
 ```
 # Compiled and build artifacts
-*.o
-*.obj
-*.out
+*.class
+*.jar
+*.war
+*.ear
+*.scala
+*.sbt
+target/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Dependencies
+lib_managed/
+project/
+*.lock
 
 # Editors
-.vscode/
 .idea/
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
 ```
