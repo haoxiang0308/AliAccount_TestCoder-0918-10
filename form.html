@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form for PHP Processing</title>
+</head>
+<body>
+    <h1>Sample Form</h1>
+    <form action="form_handler.php" method="POST">
+        <div>
+            <label for="name">Name (required):</label><br>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+            <label for="email">Email (required):</label><br>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message"></textarea>
+        </div>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
