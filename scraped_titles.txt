@@ -1,0 +1,9 @@
+URL: https://httpbin.org/html
+Title: No title found
+--------------------------------------------------
+URL: https://example.com
+Title: Example Domain
+--------------------------------------------------
+URL: https://httpbin.org/robots.txt
+Title: No title found
+--------------------------------------------------
