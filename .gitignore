@@ -1,3 +1,31 @@
 ```
-# SQL query files - assuming this is a source file, no need to ignore
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.so
+*.dll
+
+# Dependencies
+.Rprofile
+.Renviron
+packrat/
+renv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.vscode/
+.idea/
+
+# R-specific temp files
+*.Rout
+*.Rcheck/
+*.tar.gz
 ```
