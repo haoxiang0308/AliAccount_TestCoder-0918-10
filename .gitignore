@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored - both added files are Ruby source code files (.rb) which are legitimate source files that should be tracked in version control.
