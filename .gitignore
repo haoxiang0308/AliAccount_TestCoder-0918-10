@@ -1,5 +1,14 @@
 ```
-# Kubernetes and deployment files
-k8s-service-*.yaml
-"k8s-service-config_$(date*
+# Output files
+output*.txt
+
+# Package files
+*.deb
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
