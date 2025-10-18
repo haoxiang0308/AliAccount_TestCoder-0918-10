@@ -1,7 +1,28 @@
 ```
-# Temporary files
+# Configuration files
+*.ini
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Docker-related
-Dockerfile.flask_app_*
+# Editors
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+.env
+.env.local
 ```
