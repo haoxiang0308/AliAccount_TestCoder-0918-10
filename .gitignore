@@ -1,7 +1,32 @@
 ```
-# SQL query files - assuming these might be generated
-*.sql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
-# If this is a database project, you might want to be more specific
-# For now, treating as potentially generated content
+# Dependencies
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Python cache
+.mypy_cache/
+.pytest_cache/
 ```
