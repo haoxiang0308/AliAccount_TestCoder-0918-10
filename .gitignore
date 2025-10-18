@@ -1,10 +1,5 @@
 ```
-# Environment files
-.env
-.env.local
-.env.*
-
-# Temporary and generated files
+# Temporary files
 *.tmp
 *.swp
 *.swo
@@ -12,18 +7,69 @@
 # Logs
 *.log
 
+# Environment files
+.env
+.env.local
+*.env.*
+
 # Editor/IDE files
 .vscode/
 .idea/
-*.pyc
-__pycache__/
+*.swp
+*.swo
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Dependency directories
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Build artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
 node_modules/
 venv/
 .venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+coverage/
+htmlcov/
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
