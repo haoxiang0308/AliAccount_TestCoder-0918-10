@@ -1,101 +1,43 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
+# OCaml build artifacts
+*.cmi
+*.cmo
+*.cmx
+*.cma
+*.cmxa
 *.exe
-*.dll
-*.so
-*.a
 *.out
+*.o
+*.a
+*.so
+*.dll
+*.dylib
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+# Dune build directory
+_build/
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# OPAM local switch
+.opam/
 
-# Environment
-.env
-.env.local
-.env.
+# Merlin configuration
+.merlin
 
-# Editors
+# Editor/IDE files
 .vscode/
 .idea/
+*.swp
+*.swo
+*.tmp
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-target/
-
-# Python specific (in case of mixed project)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
+# System files
 .DS_Store
 Thumbs.db
 
-# Node specific (in case of mixed project)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-lerna-debug.log*
+# Logs
+*.log
 
-# Go specific
-*.a
-*.o
-*.so
-*.out
-*.test
-*.prof
-cover.out
-coverage.out
-
-# Compression
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment files
+.env
+.env.local
+*.env.*
 ```
