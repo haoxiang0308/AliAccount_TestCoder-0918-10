@@ -1,14 +1,20 @@
 ```
-# Flutter/Dart specific ignores
-**/build/
-**/ios/Flutter/.last_build_id
-**/linux/flutter/ephemeral
-**/macos/Flutter/ephemeral
-**/windows/flutter/ephemeral
-.dart_tool/
-.packages
-*.iws
-*.sw?
-*~
+# Compiled Scala files
+*.class
+
+# Dependencies
+target/
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# System files
 .DS_Store
+Thumbs.db
 ```
