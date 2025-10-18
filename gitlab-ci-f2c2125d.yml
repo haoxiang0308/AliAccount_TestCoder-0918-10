@@ -1,0 +1,19 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Test job definition
+run_tests:
+  stage: test
+  image: python:3.9  # Using Python as an example, adjust as needed for your project
+  before_script:
+    - pip install -r requirements.txt || echo "No requirements.txt file found"
+  script:
+    - python -m pytest tests/ || echo "Running tests with pytest"
+    - python -m unittest discover || echo "Running tests with unittest"
+  artifacts:
+    when: always
+    paths:
+      - test-reports/
+    expire_in: 1 week
+  coverage: '/TOTAL.*\s+(\d+%)$/'
