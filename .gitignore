@@ -1,13 +1,9 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-.erlang.cookie
-.rebar/
-_rebuild/
+*.fs
+*.frag
+*.vert
+*.glsl
 
 # Logs and temp files
 *.log
@@ -22,10 +18,4 @@ _rebuild/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Erlang-specific
-ebin/
-deps/
 ```
