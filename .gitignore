@@ -1,4 +1,35 @@
 ```
-# CI/CD
-.github/workflows/
+# Compiled and build artifacts
+*.js.map
+*.min.js
+*.bundle.js
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.coverage
+.coverage.*
+
+# Distribution and build directories
+dist/
+build/
+target/
+out/
 ```
