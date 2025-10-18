@@ -1,5 +1,46 @@
-```
-# Configuration files
-*.yml
-*.yaml
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.cov
+*.jl.info
+*.so
+*.dll
+*.dylib
+
+# Build artifacts
+build/
+dist/
+*.o
+*.a
+*.obj
+*.out
+
+# Dependencies
+.julia/
+deps/build.jl
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage
+coverage/
+*.cov
+*.info
+
+# System
+.DS_Store
+Thumbs.db
 ```
