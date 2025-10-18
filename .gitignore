@@ -1,5 +1,32 @@
-(random_hello_c2d9e028.go is a source file, so no .gitignore rules needed)
+```
+# Temporary PHP files
+*.php~
+*.php.tmp
 
-```go
+# Compiled PHP files
+*.phpc
 
+# Cache directories
+.cache/
+tmp/
+temp/
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
