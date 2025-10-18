@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file 'ancestry_relations.pl' appears to be a source code file (Prolog file) which should not be ignored.
+```
+# Executables
+swap_and_save
+
+# Swap result files
+swap_result_*.txt
+
+# Compiled files
+*.o
+*.obj
+*.out
+```
