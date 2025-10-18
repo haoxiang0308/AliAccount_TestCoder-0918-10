@@ -1,14 +1,28 @@
 ```
-#Temp files
-*.tmp
-*.temp
-tmp.*
-
-#Nim build artifacts
-*.nim.cfg
-*.nim.cache
+# Compiled and build artifacts
+*.beam
 *.o
-*.out
-nimcache/
-nimcache-*/
+*.obj
+
+# Erlang/OTP specific
+.eunit/
+.coverage/
+.erlang.cookie
+
+# Dependencies
+rebar3/
+_rebuild/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
