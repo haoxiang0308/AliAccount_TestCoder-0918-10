@@ -1,58 +1,59 @@
 ```
-# Compiled and build artifacts
-*.dart.js
-*.js
-*.map
-*.pem
-*.key
-*.crt
-*.der
-*.p12
-*.pfx
-*.p7b
-*.p7c
-*.p7r
-*.spc
-*.sst
-*.cer
-*.crl
-*.sst
-*.tmp
+# Compiled files
+*.class
 
 # Dependencies
-.pub/
-.buildlog
-.packages
+__pycache__/
+*.pyc
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution
+# Build artifacts
 dist/
 build/
-*.tar.gz
+target/
+*.jar
+*.war
 *.zip
+*.tar.gz
 
-# Temporary files
-.DS_Store
-Thumbs.db
+# Compression files
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
 ```
