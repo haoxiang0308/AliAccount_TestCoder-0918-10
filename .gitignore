@@ -1,4 +1,4 @@
 ```
-# SQL files
-*.sql
+# Compiled and build artifacts
+*.css
 ```
