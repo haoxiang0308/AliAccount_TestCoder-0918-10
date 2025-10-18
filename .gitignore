@@ -1,6 +1,3 @@
-```
-*.txt
-*.tmp
-*.swp
-*.log
-```
+(image files should not be added to .gitignore, and there are no build artifacts, dependencies, or temp files in the changes)
+
+(only image files and source code files are present, so no ignores needed)
