@@ -1,16 +1,20 @@
 ```
-# Compiled and build artifacts
-*.rds
-*.RData
-*.o
-*.so
-*.dll
+# Zig build artifacts
+zig-cache/
+zig-out/
 
 # Dependencies
-.Rprofile
-.Renviron
-packrat/
-renv/
+.zig/
+zig-*/
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
 # Logs and temp files
 *.log
@@ -18,14 +22,32 @@ renv/
 *.swp
 
 # Editors
-.Rhistory
-.Rapp.history
-.Rproj.user/
 .vscode/
 .idea/
 
-# R-specific temp files
-*.Rout
-*.Rcheck/
-*.tar.gz
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python (if present)
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
 ```
