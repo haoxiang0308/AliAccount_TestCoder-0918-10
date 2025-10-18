@@ -1,31 +1,32 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.ez
-ebin/
-_build/
+# Dart/Flutter build artifacts
+.dart_tool/
+.build/
+dist/
+*.dart.js
+*.js
+*.map
 
 # Dependencies
-deps/
-mix/
-.plt
+.pub/
+.packages
 
-# Editors
+# Logs
+*.log
+**/logs
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
