@@ -1,25 +1,36 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.mod
-*.exe
+# Compiled Java/Scala classes
+*.class
 
 # Dependencies
-build/
-dist/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+target/
+lib/
+.libs/
 
 # Environment
 .env
 .env.local
 .env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# System
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.temp
 ```
