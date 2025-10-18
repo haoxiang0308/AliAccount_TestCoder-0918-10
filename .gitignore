@@ -1,1 +1,4 @@
-Nothing should be ignored in this case. The added file `test_2lreglsd.test.js` is a JavaScript test file, which is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Configuration files
+*.hcl
+```
