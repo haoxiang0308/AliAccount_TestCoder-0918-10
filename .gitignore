@@ -1,1 +1,31 @@
-(empty)
+```
+# Script files
+*.sh
+
+# Temporary and build artifacts
+*.tmp
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build directories
+dist/
+build/
+target/
+```
