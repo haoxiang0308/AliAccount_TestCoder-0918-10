@@ -1,45 +1,11 @@
-```
-# Database files
-*.sql
+```gitignore
+# R build artifacts
+*.Rproj.user/
+.Rhistory
+.RData
+*.rds
+*.RData.save
 
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# System files
-.DS_Store
-Thumbs.db
+# Images (keeping the PNG as it appears to be output)
+# scatter_plot_9982.png - keeping this as it may be intentional output
 ```
