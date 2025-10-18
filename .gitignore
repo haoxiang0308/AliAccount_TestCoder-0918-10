@@ -1,5 +1,1 @@
-(load_and_summary.r is a source file, so no ignores needed)
-
-```r
-
-```
+Nothing should be ignored in this case, as only a single Java source file was added without any build artifacts, dependencies, or temporary files.
