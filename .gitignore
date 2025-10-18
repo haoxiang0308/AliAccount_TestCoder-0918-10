@@ -4,14 +4,9 @@
 *.o
 *.obj
 
-# Erlang/OTP specific
-.eunit/
-.coverage/
-.erlang.cookie
-
 # Dependencies
-rebar3/
-_rebuild/
+ebin/
+deps/
 
 # Logs and temp files
 *.log
@@ -22,7 +17,8 @@ _rebuild/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
