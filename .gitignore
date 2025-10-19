@@ -1,54 +1,33 @@
 ```
 # Compiled and build artifacts
+*.ji
 *.o
 *.obj
-*.a
-*.so
-*.dll
-*.exe
 *.out
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+.julia/
+*.julia/
+deps/
+test/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Cache
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.mypy_cache/
-.pytest_cache/
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Distribution
-dist/
-build/
-target/
-bin/
-*.tar.gz
-*.zip
-
-# System
+# System files
 .DS_Store
 Thumbs.db
 ```
