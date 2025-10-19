@@ -1,45 +1,5 @@
 ```
-#Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-#Dependencies
-node_modules/
-venv/
-.venv/
-.env
-.env.local
-.env.
-
-#Unreal Engine specific
-Binaries/
-Intermediate/
-Saved/
-.vscode/
-.idea/
-*.sln
-*.vcxproj
-*.vcxproj.filters
-*.user
-*.suo
-*.sdf
-*.opensdf
-*.VC.db
-*.VC.VC.opendb
-
-#Logs and temp files
-*.log
-*.tmp
-*.swp
-
-#System files
-.DS_Store
-Thumbs.db
+# Thrift generated files
+*.thrift.gen-*/
+gen-*/
 ```
