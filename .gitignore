@@ -1,28 +1,57 @@
 ```
-# Compiled and build artifacts
+# Haskell build artifacts
+*.hi
 *.o
-*.obj
-*.out
+*.dyn_o
+*.so
+*.dll
+*.dylib
+*.prof
+*.vobj
+*.p_o
+*.s
+*.hc
+*.hi-boot
+*.o-boot
+*.dyn_hi
+*.dyn_o
+*.hie
 
-# Dependencies
-.julia/
-*.jl.c
+# Cabal
+dist/
+dist-*
+cabal-dev/
+*.ghc.environment
+*.ghci.conf
 
-# Logs and temp files
-*.log
-*.tmp
+# Stack
+.stack-work/
+.stack/
+stack.yaml.lock
+
+# HLS (Haskell Language Server)
+.hie/
+.hie-bios/
+
+# Vim temp files
 *.swp
+*.swo
+*~
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.
+.env.*
 
-# Editors
+# Editor/IDE
 .vscode/
 .idea/
+*.tmp
 
-# System files
+# OS
 .DS_Store
 Thumbs.db
 ```
