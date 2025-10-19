@@ -1,1 +1,37 @@
-Nothing to output - the added file 'product_klsv2gtne30m.ts' is a TypeScript source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.fsxproj.intermediate
+*.fsi
+*.fsx~
+*.fs~
+*.dll
+*.exe
+*.pdb
+*.optdata
+*.sln.cache
+
+# Dependencies
+.paket/
+packages/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.userprefs
+*.user
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
