@@ -1,47 +1,9 @@
 ```
-# Compiled and build artifacts
-*.class
-*.o
-*.obj
-*.out
-*.jar
-*.war
-*.ear
-*.so
-*.dll
-*.exe
-
-# Dependencies
-lib/
-target/
-.libs/
-.project
-.classpath
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Scala specific
-*.tasty
-*.jar
-.libs/
-.bsp/
-.metals/
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
 ```
