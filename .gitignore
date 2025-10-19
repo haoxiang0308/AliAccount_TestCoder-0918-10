@@ -1,1 +1,21 @@
-Nothing should be ignored since only a source code file (.zig) was added.
+```
+# Temp files
+*.tmp
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Editors
+.vscode/
+.idea/
+
+# Makefile artifacts
+Makefile_*
+```
