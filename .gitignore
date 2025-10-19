@@ -1,8 +1,30 @@
 ```
-# CI/CD
-.gitlab-ci.yml
+# Compiled files
+*.o
+*.obj
+*.hi
 
-# YAML files
-*.yml
-*.yaml
+# Haskell specific
+.hi
+.o
+
+# Dependencies
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
