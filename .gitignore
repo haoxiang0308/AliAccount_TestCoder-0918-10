@@ -1,5 +1,7 @@
-(lambda_function_success.py is a source file, so no .gitignore rules needed)
+```
+# Compiled files
+*.class
 
-```python
-
+# Generated files
+point_data_*.txt
 ```
