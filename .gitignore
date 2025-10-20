@@ -1,7 +1,8 @@
 ```
+# Ruby specific
+*.rb~
+
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
 *.exe
@@ -11,30 +12,24 @@ __pycache__/
 *.out
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+vendor/bundle/
+.bundle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.swo
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # System files
 .DS_Store
@@ -43,9 +38,81 @@ Thumbs.db
 # Coverage
 coverage/
 htmlcov/
-.coverage
+*.coverage
 
-# Compressed files
+# Python (if present in project)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
+.mypy_cache/
+.pytest_cache/
+.hypothesis/
+
+# Node.js (if present in project)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnp/
+.pnp.js
+web-build/
+dist/
+build/
+*.min.js
+*.min.css
+
+# Java (if present in project)
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+build/
+out/
+
+# Go (if present in project)
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+# C/C++ (if present in project)
+*.o
+*.a
+*.so
+*.obj
+*.exe
+*.dll
+*.dylib
+*.plist
+*.d
+.libs/
+.libs-hidden/
+.libs-hidden-*/
+
+# Compression
 *.zip
 *.gz
 *.tar
@@ -68,4 +135,6 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Images (not ignored as they may be part of the project)
 ```
