@@ -1,4 +1,26 @@
 ```
-# Shader files
-*.fs
+# Compiled and build artifacts
+*.plc
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+*.so
+*.dll
+*.a
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
