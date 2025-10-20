@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file 'BnzgADUS5Ixs.jl' is a Julia source code file, which should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Protocol buffer files
+*.proto
+
+# Compiled proto files (if any generated files exist)
+*.pb.go
+*.py
+*.java
+*.js
+*.ts
+*.cs
+*.php
+*.rb
+*.cpp
+*.h
+*.objc
+*.swift
+*.dart
+*.rust
+
+# Proto cache/build directories
+proto/
+```
