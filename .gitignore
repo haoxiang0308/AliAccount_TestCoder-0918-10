@@ -1,38 +1,23 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.xdv
+# Compiled and build artifacts
+*.o
+*.obj
+*.hi
 
-# Editor/IDE files
+# Dependencies
+dist/
+build/
+cabal/
+.stack-work/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
 
 # Environment
 .env
