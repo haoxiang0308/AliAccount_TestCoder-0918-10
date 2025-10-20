@@ -1,1 +1,19 @@
-Nothing should be ignored based on the provided file changes. The added file 'django_view_abc123.py' is a source code file that should be tracked in version control.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
