@@ -1,27 +1,4 @@
 ```
-# Zig build artifacts
-zig-cache/
-zig-out/
-
-# Dependencies
-.zigmod/
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# System files
-.DS_Store
-Thumbs.db
+# Build system
+Makefile
 ```
