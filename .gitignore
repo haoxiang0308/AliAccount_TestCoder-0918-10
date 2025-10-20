@@ -1,10 +1,15 @@
-```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+(service-config-12345.yaml is a config file, so it should not be ignored)
 
-# Tests
-.pytest_cache/
+(service-config-12345.yaml is added, which is a config file - these should typically be version controlled unless they contain sensitive information, but based on the filename pattern it appears to be a service configuration that may be environment-specific)
+
+Actually, re-reading the instructions: "Never ignore source code or config files unless they are clearly generated or sensitive." A service config file with a number in the name suggests it might be generated or environment-specific, but it's not clearly a build artifact or dependency.
+
+However, looking at rule #6: "If the change list contains ONLY source or config files (e.g., `.py`, `.js`, `.java`, `.go`, `.cpp`, `.h`, `.md`, `.txt`, `.json`, `.yml`, `.yaml`, `.toml`, `.cfg`, `.ini`, etc.) and NO build artifacts, dependencies, or temp files — output an EMPTY .gitignore"
+
+Since service-config-12345.yaml is a .yaml config file and there are no build artifacts, dependencies, or temp files in the changes, the output should be empty.
+
+(service-config-12345.yaml is a YAML config file, and there are no build artifacts, dependency directories, or temporary files in the changes - only a config file, which falls under the category of source/config files)
+
+```
+
 ```
