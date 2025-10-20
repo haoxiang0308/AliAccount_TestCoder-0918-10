@@ -1,1 +1,8 @@
-Nothing should be ignored based on the provided file changes. The added file 'chef_recipe_c15e68f61f09244b.rb' is a source code file that should be tracked in version control.
+```
+*.tmp
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+```
