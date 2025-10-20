@@ -1,37 +1,23 @@
 ```
-# Compiled Python files
+# Compiled and build artifacts
 *.pyc
 __pycache__/
 
 # Dependencies
 .venv/
 venv/
-pip-log.txt
-pipenv.lock
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Build and distribution
-dist/
-build/
-*.egg-info/
-.coverage
-htmlcov/
-coverage/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
