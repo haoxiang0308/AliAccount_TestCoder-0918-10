@@ -1,11 +1,15 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
 
 # Dependencies
-.venv/
-venv/
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
@@ -20,8 +24,15 @@ venv/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Test files
-*.py~test*
-test_*.py
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
 ```
