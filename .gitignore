@@ -1,12 +1,5 @@
-```
-#Temp files
-*.tmp
-*.swp
-*.swo
+(lambda_function_success.py is a source file, so no .gitignore rules needed)
 
-#Shell scripts backup
-*backup_script_*.sh
+```python
 
-#Logs
-*.log
 ```
