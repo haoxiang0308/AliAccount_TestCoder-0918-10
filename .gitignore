@@ -1,1 +1,18 @@
-Nothing needs to be added to .gitignore for this change list. The file `check_even.ml` is a source code file that should be tracked in version control.
+```
+# GitHub workflow artifacts (if any generated files exist)
+.github/workflows/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
