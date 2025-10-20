@@ -5,6 +5,7 @@
 *.pmc
 
 # Dependencies
+cpan/
 lib/
 
 # Logs and temp files
@@ -12,12 +13,12 @@ lib/
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 ```
