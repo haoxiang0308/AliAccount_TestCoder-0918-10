@@ -1,1 +1,22 @@
-Nothing should be ignored based on the provided file changes. The added file 'ancestry_relations.pl' appears to be a source code file (Prolog file) which should not be ignored.
+```
+# Compiled and build artifacts
+*.hcl
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
