@@ -2,9 +2,33 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.js
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Temp files
-tmp/
+# Dependencies
+target/
+Cargo.lock
+
+# Logs and temp files
+*.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Rust-specific
+**/target/
+Cargo.lock
 ```
