@@ -1,14 +1,17 @@
 ```
-# PowerShell session files
-*.ps1
+# OCaml compiled files
+*.cmi
+*.cmo
+*.cma
+*.cmx
+*.cmxa
+*.o
+*.obj
 
-# OpenSSL related files
-"$(openssl*
-
-# Temporary and session files
-*.tmp
-*.swp
-
-# Logs
-*.log
+# Executables
+*.exe
+*.out
+example
+example_new
+*_*.*
 ```
