@@ -1,9 +1,49 @@
-```
+```julia
+# Julia-specific ignores
+*.ji
+*.jl.c
+*.jl.o
+*.so
+*.dll
+*.dylib
+*.dSYM/
+*.DS_Store
+
+# Build artifacts
+build/
+dist/
+*.build/
+*.dist/
+
+# Package manager
+.julia/
+.Julia/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
 # Temporary files
 *.tmp
-*.temp
+*~
+.DS_Store
+Thumbs.db
 
-# Shell/command files
-page_\$(date*
-random_page_*.html
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python/
 ```
