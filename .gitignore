@@ -1,11 +1,16 @@
 ```
-# Compiled Java/Scala classes
-*.class
+# Compiled and build artifacts
+*.pyc
+__pycache__/
 
 # Dependencies
-target/
-lib/
-.libs/
+.venv/
+venv/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
 # Environment
 .env
@@ -15,22 +20,21 @@ lib/
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Logs
-*.log
-
-# Coverage
+# Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# System
+# Python specific
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
+
+# System files
 .DS_Store
 Thumbs.db
-
-# Temp files
-*.tmp
-*.temp
 ```
