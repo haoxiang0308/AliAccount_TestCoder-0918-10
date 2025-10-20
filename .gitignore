@@ -1,25 +1,26 @@
 ```
-# PowerShell specific
-*.ps1xml
-*.psc1
-*.psd1
-*.psm1
+# Compiled and build artifacts
+*.beam
+*.app
+ebin/
+_build/
+
+# Dependencies
+deps/
+.erlang.cookie
 
 # Logs and temp files
 *.log
 *.tmp
+
+# Editors
+.vscode/
+.idea/
 *.swp
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
