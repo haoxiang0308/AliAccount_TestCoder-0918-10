@@ -1,35 +1,3 @@
-```
-# Compiled Python files
-*.pyc
-__pycache__/
+(filtered_data_zomjqh5f.py and script_generator.py are source files, no build artifacts, dependencies, or temp files in the change list)
 
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.swp
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Coverage reports
-.coverage
-htmlcov/
-coverage/
-
-# Python cache
-.mypy_cache/
-.pytest_cache/
-```
+(empty — output nothing)
