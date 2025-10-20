@@ -1,4 +1,30 @@
 ```
-# Compiled files
-*.cs
+# LaTeX auxiliary files
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdfsync
+*.run.xml
+*.bcf
+*.xml
+
+# Build artifacts
+build/
+dist/
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
