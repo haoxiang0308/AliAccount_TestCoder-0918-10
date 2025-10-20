@@ -1,1 +1,45 @@
-Nothing should be ignored based on the provided file changes. The added file 'BnzgADUS5Ixs.jl' is a Julia source code file, which should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Test files (if they follow naming pattern)
+*.pytest*
+*.test*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+```
