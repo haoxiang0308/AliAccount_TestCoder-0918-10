@@ -1,36 +1,18 @@
-```julia
-# Julia-specific ignores
-*.ji
-*.jl.cov
-*.jl.info
-.coverage/
-.julia/
+```
+# Compiled and build artifacts
+multiplication_table
+randomTable53ZOSJRz
 
 # Dependencies
-deps/
-test/
-
-# Build artifacts
-build/
-dist/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
+.nimble/
+nimcache/
 
 # Logs and temp files
 *.log
 *.tmp
-*.out
+*.swp
 
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 ```
