@@ -1,15 +1,52 @@
 ```
-# LaTeX build artifacts
-*.aux
+# VBA/Office files
+*.vba
+*.bas
+*.vbs
+*.vbe
+*.wsf
+*.wsc
+
+# Office temporary files
+*.tmp
+*.temp
+~$*
+.DS_Store
+Thumbs.db
+
+# Logs
 *.log
-*.toc
-*.lof
-*.lot
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
 *.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 ```
