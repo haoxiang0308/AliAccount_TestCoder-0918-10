@@ -1,4 +1,14 @@
 ```
-# Generated from file changes
-*.thrift
+# VBA specific ignores
+*.vba~
+
+# Backup files
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
