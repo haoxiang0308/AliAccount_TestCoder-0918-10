@@ -1,35 +1,106 @@
 ```
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-*.pyc
-__pycache__/
-*.log
-*.tmp
-*.swp
-.DS_Store
-Thumbs.db
-.env
-.env.local
-*.env.*
-node_modules/
-venv/
-.venv/
-.vscode/
-.idea/
-dist/
+# Compiled files
+*.class
+
+# Dependencies
+lib/
+libs/
+dependency/
+dependencies/
+
+# Build directories
 build/
 target/
-.gradle/
+out/
+dist/
+bin/
+obj/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.project
+.classpath
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+*~
+
+# Environment
+.env
+.env.local
+.env.*
+venv/
+.venv/
+env/
+.ENV
+
+# Package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.venv/
+venv/
+ENV/
+.ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/
 .mypy_cache/
 .pytest_cache/
-coverage/
-htmlcov/
-.coverage
+.hypothesis/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+hs_err_pid*
+.recommenders
+
+# Gradle
+.gradle/
+build/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# Compressed files
 *.zip
 *.gz
 *.tar
@@ -52,4 +123,5 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
 ```
