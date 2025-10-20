@@ -1,1 +1,32 @@
-Nothing should be ignored based on the provided file changes, as they are only Haskell source files (.hs) which are source code and not build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdoc
+*.o
+*.obj
+
+# Dependencies
+.Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+```
