@@ -1,29 +1,41 @@
 ```
-# Compiled and build artifacts
-*.hs-boot
-*.hi
+# Build artifacts
 *.o
-*.dyn_o
-*.so
-*.dll
+*.obj
+*.out
 *.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-.stack-work/
-.cabal-sandbox/
-dist/
-dist-newstyle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# System
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Environment
 .env
