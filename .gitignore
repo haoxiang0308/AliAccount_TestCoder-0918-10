@@ -1,31 +1,54 @@
 ```
-# Temporary and backup files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.swo
 
-# Shell script backups (if any)
-*.sh~
-
-# Logs
-*.log
-
-# Environment files
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Compressed files
+# Distribution
+dist/
+build/
+target/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Go specific
+*.a
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Archives
 *.zip
 *.gz
 *.tar
