@@ -1,31 +1,39 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.o
-*.obj
-
-# Dependencies
-.erlang.cookie
-.rebar/
-_rebuild/
-
-# Logs and temp files
-*.log
+# VBA/Office files
+*.vba
+*.bas
+*.cls
+*.frm
+*.vbp
+*.ds
 *.tmp
-*.swp
 
-# Environment
+# Python files
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
 
-# Editors
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*~
+
+# IDE/Editor files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Erlang-specific
-ebin/
-deps/
+# Build/dist directories
+dist/
+build/
+target/
 ```
