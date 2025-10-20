@@ -1,12 +1,14 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# PowerShell session files
+*.ps1
 
-# Output files
-output_*.txt
+# OpenSSL related files
+"$(openssl*
 
-# Executables
-max_array_element
+# Temporary and session files
+*.tmp
+*.swp
+
+# Logs
+*.log
 ```
