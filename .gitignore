@@ -1,35 +1,32 @@
 ```
-# Kubernetes/YAML deployment files
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.swo
 
-# If this is a Node.js project
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# Dependencies
+.jazzy/
+.swiftpm/
+Packages/
+.build/
 
-# Environment files
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 .env.*
 
-# Logs
-*.log
-
-# Temporary files
-*.tmp
-*.temp
-
-# Editor files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Build artifacts (if any)
-dist/
-build/
-coverage/
-*.out
+# System files
+.DS_Store
+Thumbs.db
 ```
