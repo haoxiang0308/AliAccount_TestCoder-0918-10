@@ -1,4 +1,35 @@
-```
-# Build system
-Makefile_random123
-```
+# Compiled and build artifacts
+*.ji
+*.so
+*.cache
+*.appdata.xml
+
+# Julia-specific directories and files
+julia-*/
+share/julia/compiled/
+share/julia/stdlib/
+share/julia/test/
+share/julia/julia-config.jl
+
+# Dependency and package directories
+dist/
+build/
+target/
+*.tar.gz
+*.zip
+*.gz
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
