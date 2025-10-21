@@ -1,35 +1,47 @@
-```
-# Zig build artifacts
-zig-cache/
-zig-out/
+#Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.a
-*.lib
-*.so
-*.dylib
+*.out
+*.exe
 *.dll
+*.so
+*.a
+*.class
 
-# Dependencies
-deps/
+#Dependencies
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
-# Logs and temp files
+#Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
+*.log
 
-# Environment
+#Environment files
 .env
 .env.local
 .env.*
 
-# Editors
+#Editors and IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# System files
+#System files
 .DS_Store
 Thumbs.db
-```
+
+#Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
