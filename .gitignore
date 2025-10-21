@@ -1,8 +1,6 @@
-```
-# Swap result files
-swap_result_*.txt
-
-# Build artifacts
+#Compiled and build artifacts
+*.pyc
+*.class
 *.o
 *.obj
 *.exe
@@ -10,53 +8,6 @@ swap_result_*.txt
 *.so
 *.a
 *.out
-
-# Temp files
-*.tmp
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.Python
-*.pyd
-*.so
-*.egg-info/
-.eggs/
-
-# Compiled
-*.class
-*.jar
-*.war
-*.ear
-*.o
-*.a
-*.lib
-*.dll
-*.so
-*.dylib
-*.exe
-
-# Compressed
 *.zip
 *.gz
 *.tar
@@ -79,4 +30,30 @@ __pycache__/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.log
+*.tmp
+*.swp
+*.swo
+*.env
+*.env.local
+*.env.*
+.DS_Store
+Thumbs.db
+#Dependencies
+venv/
+.venv/
+node_modules/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+#Editors
+.vscode/
+.idea/
+#Coverage
+coverage/
+htmlcov/
+.coverage
