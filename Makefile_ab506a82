@@ -1,0 +1,52 @@
+# C++ Project Makefile
+
+# Compiler
+CXX = g++
+
+# Compiler flags
+CXXFLAGS = -Wall -Wextra -std=c++17
+
+# Source directory
+SRCDIR = src
+
+# Build directory
+BUILDDIR = build
+
+# Test directory
+TESTDIR = test
+
+# Source files (adjust as needed)
+SOURCES = $(wildcard $(SRCDIR)/*.cpp)
+
+# Object files
+OBJECTS = $(SOURCES:$(SRCDIR)/%.cpp=$(BUILDDIR)/%.o)
+
+# Executable name
+TARGET = main
+
+# Default target
+all: $(TARGET)
+
+# Build target
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(BUILDDIR)/$(TARGET)
+
+# Compile source files
+$(BUILDDIR)/%.o: $(SRCDIR)/%.cpp
+	@mkdir -p $(BUILDDIR)
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: $(TARGET)
+	@echo "Running tests..."
+	@# Add your test commands here, for example:
+	@# ./$(BUILDDIR)/$(TARGET) --test
+	@echo "Tests completed."
+
+# Clean target
+clean:
+	@echo "Cleaning build directory..."
+	@rm -rf $(BUILDDIR)/*
+	@echo "Clean complete."
+
+.PHONY: all test clean
