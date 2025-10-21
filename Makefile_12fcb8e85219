@@ -1,0 +1,47 @@
+# Makefile for C++ project
+CXX = g++
+CXXFLAGS = -Wall -Wextra -std=c++17
+LDFLAGS = 
+SOURCES = $(wildcard *.cpp)
+OBJECTS = $(SOURCES:.cpp=.o)
+TARGET = main
+
+# Default target
+all: build
+
+# Build target
+build: $(TARGET)
+	@echo "Build completed successfully!"
+
+$(TARGET): $(OBJECTS)
+	$(CXX) $(OBJECTS) -o $(TARGET) $(LDFLAGS)
+
+# Compile .cpp files to .o files
+%.o: %.cpp
+	$(CXX) $(CXXFLAGS) -c $< -o $@
+
+# Test target
+test: build
+	@echo "Running tests..."
+	@if [ -f ./$(TARGET) ]; then \
+		./$(TARGET); \
+	else \
+		echo "No executable found. Run 'make build' first."; \
+	fi
+
+# Clean target
+clean:
+	@echo "Cleaning build artifacts..."
+	rm -f $(OBJECTS) $(TARGET)
+	@echo "Clean completed!"
+
+# Help target
+help:
+	@echo "Available targets:"
+	@echo "  build - Compiles the project"
+	@echo "  test  - Runs tests after building"
+	@echo "  clean - Removes build artifacts"
+	@echo "  all   - Builds the project (default)"
+	@echo "  help  - Shows this help message"
+
+.PHONY: all build test clean help
