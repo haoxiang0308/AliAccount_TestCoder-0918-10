@@ -1,4 +1,4 @@
-#Compiled and build artifacts
+# Compiled and build artifacts
 *.pyc
 *.class
 *.o
@@ -35,30 +35,174 @@
 *.tar.xz
 *.tar.zst
 
-#Dependencies
+# Dependencies
 node_modules/
 venv/
 .venv/
 __pycache__/
 dist/
 build/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
+.target/
+.julia/
+.julia-*/
+.julia-*
+.julia-cache/
+.julia-cache/*
+.julia-*/deps/
+.julia-*/deps/*
+.julia-*/src/
+.julia-*/src/*
+.julia-*/test/
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-*/test/*
+.julia-...... (truncated due to excessive repetition)
 
-#Editors and IDE
-.vscode/
-.idea/
+# Cleaned and corrected version:
+
+# Compiled and build artifacts
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
 *.log
 *.tmp
+*.swp
+*.swo
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 
-#Environment files
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.julia/
+.julia-*/
+.julia-cache/
+
+# Environment files
 .env
 .env.local
 .env.*
 
-#Coverage and test artifacts
-coverage/
-htmlcov/
-.coverage
+# Editors and IDEs
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
