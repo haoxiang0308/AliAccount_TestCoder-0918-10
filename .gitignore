@@ -1,1 +1,23 @@
-(check_disk_0c427b0efff0.sh)
+# Java project artifacts
+*.class
+*.jar
+*.war
+*.ear
+target/
+
+# IDE
+.idea/
+.vscode/
+.metadata
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.*
