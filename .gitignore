@@ -1,4 +1,3 @@
-(load_and_summarize.r is an R source file, which should not be ignored)
+```
 
-# No build artifacts, dependencies, or temporary files detected in changes
-# Only source file load_and_summarize.r was added, which should not be ignored
+```
