@@ -1,16 +1,2 @@
-```
-# Compiled Erlang files
-*.beam
-
-# Dependencies
-rebar3/
-.erlang.cookie
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-```
+# Database dump
+dcsxui7o05.sql
