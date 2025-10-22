@@ -1,69 +1,163 @@
-```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-*.class
-*.exe
-*.dll
-*.so
-*.a
-*.out
-
-# Dependencies
-node_modules/
-venv/
-.venv/
+# Xcode
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata
+*.moved-aside
+.DS_Store
+# Build artifacts
+build/
+DerivedData/
+*.build/
+# Logs
+*.log
+# Swift Package Manager
+.swiftpm/
+# CocoaPods
+Pods/
+# Carthage
+Carthage/Checkout/
+Carthage/Build/
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+# Environment
 .env
 .env.local
 .env.*
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Editors
-.vscode/
-.idea/
+# Temporary files
+*.tmp
 *.swp
 *.swo
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
+# IDE
+.vscode/
+.idea/
+# macOS
+*.DS_Store
+# Swift
+*.swiftmodule
+*.swiftdoc
+# Xcode 12+ cache
+.swiftpm/xcode/project.xcworkspace/contents.xcworkspacedata
+.swiftpm/xcode/xcuserdata/
+# Generated files
+*.generated.swift
+# App Store
+*.ipa
+*.pkg
+*.dSYM.zip
+*.dSYM
+# Other
 *.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
 *.tar.gz
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab
+*.tar.arj
+*.tar.rpm
+*.tar.deb
+*.tar.Z
+*.tar.lz
+*.tar.lzo
+*.tar.7z
+*.tar.rar
+*.tar.zst
+*.tar.lzma
+*.tar.lz4
+*.tar.lzh
+*.tar.cab......(truncated)
