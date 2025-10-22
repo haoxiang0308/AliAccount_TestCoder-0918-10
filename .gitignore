@@ -1,12 +1,11 @@
-```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
+# Smart Contract Files
+*.sol
 
-# Temp files
-*.tmp
-*.temp
-
-# Logs
+# Logs and temp files
 *.log
-```
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
