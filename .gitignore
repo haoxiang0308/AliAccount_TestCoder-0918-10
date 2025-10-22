@@ -1,1 +1,88 @@
-Nothing should be ignored based on the provided file changes. The added file 'DOMcAg7W72.scala' is a source code file that should be tracked in version control.
+# VBA Files
+*.bas
+*.cls
+*.frm
+*.frx
+*.vba
+*.vbg
+*.vbp
+*.vbw
+*.doc
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.mdb
+*.accdb
+*.sql
+*.csv
+*.xml
+*.json
+*.yaml
+*.yml
+*.toml
+*.ini
+*.cfg
+*.txt
+*.md
+*.log
+*.tmp
+*.swp
+*.swo
+*.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
+.vscode/
+.idea/
+# Build Artifacts
+dist/
+build/
+target/
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.julia/
+.zig/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# Original rules preserved
+*.log
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
