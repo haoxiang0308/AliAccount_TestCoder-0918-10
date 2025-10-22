@@ -1,60 +1,38 @@
-```
-# Compiled and build artifacts
-*.vcd
-*.vvp
-*.blif
-*.eblif
-*.bin
-*.hex
-*.out
-*.obj
+# Ada/SPARK files
+*.adb
+*.ads
 *.o
-
+*.ali
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+# Build artifacts
+dist/
+build/
 # Dependencies
 node_modules/
 venv/
 .venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
+target/
+.gradle/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-
 # Environment
 .env
 .env.local
-*.env.*
-
+.env.
 # Editors
 .vscode/
 .idea/
-*.swp
-*~
-
-# Build directories
-build/
-dist/
-target/
+# System files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# MyPy
-.mypy_cache/
-.pytest_cache/
-
-# Gradle
-.gradle/
-
 # Compressed files
 *.zip
 *.gz
@@ -78,4 +56,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
