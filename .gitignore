@@ -1,1 +1,54 @@
-Nothing should be ignored in this case. The added file `vpvqfdjf4om.js` appears to be a JavaScript source file, which should be tracked in version control. Since there are no build artifacts, dependencies, or temporary files in the changes, no entries need to be added to .gitignore.
+# HCL configuration files
+*.hcl
+*.tf
+*.tfvars
+*.tfstate
+*.tfstate.backup
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+# Editors
+.vscode/
+.idea/
+# Environment
+.env
+.env.local
+.env.*
+# Build artifacts
+dist/
+build/
+target/
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.julia/
+.zig/
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
