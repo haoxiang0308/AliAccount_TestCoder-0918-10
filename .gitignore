@@ -1,49 +1,39 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.class
+#Compiled and build artifacts
 *.pyc
 __pycache__/
-*.swiftmodule
-*.swiftdoc
-
-# Dependencies
-node_modules/
-venv/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.a
+*.out
+dist/
+build/
+target/
+#Dependencies
 .venv/
+venv/
+node_modules/
+.mypy_cache/
+.pytest_cache/
+.gradle/
+#Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+#Environment
 .env
 .env.local
 .env.*
-
-# Build directories
-build/
-dist/
-target/
-.gradle/
-.cargo/
-go/pkg/
-
-# Editor/IDE files
+#Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-*.tmp
-
-# System files
+#System files
 .DS_Store
 Thumbs.db
-
-# Logs
-*.log
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Compressed files
+#Compressed files
 *.zip
 *.gz
 *.tar
@@ -66,4 +56,3 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-```
