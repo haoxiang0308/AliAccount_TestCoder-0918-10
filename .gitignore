@@ -1,23 +1,29 @@
-```
+```gitignore
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-
+*.pyc
+pycache/
+*.o
+*.obj
+dist/
+build/
 # Dependencies
-lib/
-
+.venv/
+venv/
+node_modules/
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
+*.swo
+*.log.*
 # Environment
 .env
 .env.local
-*.env.*
-
+.env.*
 # Editors
 .vscode/
 .idea/
+# System/Environment
+.DS_Store
+Thumbs.db
 ```
