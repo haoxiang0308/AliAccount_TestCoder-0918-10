@@ -1,67 +1,15 @@
-```
-# Configuration and template files
-*.yml
-*.yaml
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temporary files
+# Go build artifacts
+*.exe
+*.exe.stackdump
+*.dll
+*.so
+*.dylib
+# Go vendor directory
+vendor/
+# Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors and IDEs
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Dependencies and build artifacts
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
-coverage/
-htmlcov/
-.coverage
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-```
