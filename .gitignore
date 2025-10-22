@@ -1,14 +1,2 @@
 ```
-# Flutter/Dart specific ignores
-**/build/
-**/ios/Flutter/.last_build_id
-**/linux/flutter/ephemeral
-**/macos/Flutter/ephemeral
-**/windows/flutter/ephemeral
-.dart_tool/
-.packages
-*.iws
-*.sw?
-*~
-.DS_Store
 ```
