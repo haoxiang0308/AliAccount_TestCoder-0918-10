@@ -1,19 +1,44 @@
-```
-# MATLAB files
-.matlab_*
-*.m~
-
+# Frontend files
+*.vue
+*.js
+*.ts
+*.jsx
+*.tsx
+*.css
+*.scss
+*.sass
+*.json
+*.md
+*.txt
+*.yml
+*.yaml
+*.toml
+*.cfg
+*.ini
+*.env
+.env.local
+.env.*
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
+*.swo
+# IDE and editor
+.vscode/
+.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
+# Build artifacts
+dist/
+build/
+# Dependencies
+node_modules/
+# Cache
+.cache/
+.nuxt/
+.next/
+# Environment files
 .env
 .env.local
 .env.*
-
-# Editors
-.vscode/
-.idea/
-```
