@@ -1,20 +1,2 @@
 ```
-# Compiled Scala files
-*.class
-
-# Dependencies
-target/
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# System files
-.DS_Store
-Thumbs.db
 ```

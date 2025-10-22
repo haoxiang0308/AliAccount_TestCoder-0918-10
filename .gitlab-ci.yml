@@ -1,0 +1,17 @@
+# GitLab CI configuration file
+stages:
+  - test
+
+# Test job definition
+test_job:
+  stage: test
+  image: node:16
+  before_script:
+    - npm install
+  script:
+    - npm test
+  artifacts:
+    when: always
+    expire_in: 1 week
+    paths:
+      - reports/
