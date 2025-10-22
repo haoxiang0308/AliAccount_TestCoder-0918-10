@@ -1,71 +1,23 @@
-# Environment and build artifacts
-.env
-.env.local
-.env.*
-*.env.*
-
-# Compiled and binary files
-*.pyc
-__pycache__/
-*.class
+# Fortran source files
+*.f90
+*.f
+*.F90
+*.F
+# Compiled binaries
 *.o
-*.obj
+*.mod
 *.exe
-*.dll
-*.so
-*.a
 *.out
-
-# Dependencies and package directories
-.venv/
-venv/
-node_modules/
-target/
-.gradle/
-.julia/
-.julia-*/
-.zig/
-julia-*/
-
-# Build and distribution directories
-dist/
+# Build directories
 build/
-coverage/
-htmlcov/
-.coverage
-
-# Editors and IDEs
+dist/
+# IDE and editor
 .vscode/
 .idea/
 *.swp
 *.swo
 *.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+# Environment files
+.env
+.env.local
+.env.*
