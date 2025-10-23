@@ -8,6 +8,10 @@
 *.so
 *.a
 *.out
+*.log
+*.tmp
+*.swp
+*.swo
 *.zip
 *.gz
 *.tar
@@ -46,8 +50,6 @@ target/
 #Editors and IDEs
 .vscode/
 .idea/
-*.swp
-*.swo
 *.log
 *.tmp
 
@@ -56,11 +58,11 @@ target/
 .env.local
 .env.*
 
+#System files
+.DS_Store
+Thumbs.db
+
 #Coverage and test reports
 coverage/
 htmlcov/
 .coverage
-
-#System files
-.DS_Store
-Thumbs.db
