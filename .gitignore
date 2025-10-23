@@ -1,1 +1,15 @@
-(book_36b774712792356f.json is a data file, not a build artifact, dependency, or temp file - it appears to be a legitimate project file that should be tracked)
+node_modules/
+dist/
+build/
+*.log
+*.tmp
+*.swp
+*.swo
+.env
+.env.local
+.env.
+.vscode/
+.idea/
+.coverage
+coverage/
+htmlcov/
