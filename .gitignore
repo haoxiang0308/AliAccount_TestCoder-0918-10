@@ -37,13 +37,15 @@ __pycache__/
 node_modules/
 venv/
 .venv/
+target/
+.gradle/
 .julia/
 .julia-*/
 .julia/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+.jl/
+.jl-*/
+julia-*/
+zig*/
 
 # Editors and IDEs
 .vscode/
@@ -59,9 +61,11 @@ target/
 .env.*
 
 # Coverage and test artifacts
+.coverage
 coverage/
 htmlcov/
-.coverage
+.pytest_cache/
+.mypy_cache/
 
 # System files
 .DS_Store
