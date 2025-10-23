@@ -1,0 +1,4 @@
+Description: Integer swap example
+After swap:
+First variable: 20
+Second variable: 10
