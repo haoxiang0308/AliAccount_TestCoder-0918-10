@@ -1,47 +1,17 @@
-# Fortran source files
-*.f90
-*.F90
-*.f
-*.F
-*.mod
+# Compiled and build artifacts
+*.pyc
+*.class
 *.o
-*.a
-*.so
-*.dylib
-*.dll
+*.obj
 *.exe
+*.dll
+*.so
+*.a
 *.out
-*.bin
-*.dat
 *.log
 *.tmp
 *.swp
 *.swo
-*.DS_Store
-Thumbs.db
-.env
-.env.local
-.env.*
-*.env.*
-# Build directories
-build/
-dist/
-target/
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-*.log
-*.tmp
-# Logs and cache
-*.log
-coverage/
-htmlcov/
-*.coverage
-.mypy_cache/
-.pytest_cache/
-# Compressed files
 *.zip
 *.gz
 *.tar
@@ -64,3 +34,29 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+dist/
+build/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
+
+# Editors and IDEs
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Coverage and test artifacts
+coverage/
+htmlcov/
+.coverage
