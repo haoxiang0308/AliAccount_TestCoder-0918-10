@@ -38,5 +38,16 @@ $(TEST_TARGET): test.cpp $(filter-out main.o, $(OBJECTS))
 clean:
 	rm -f *.o $(TARGET) $(TEST_TARGET)
 
+# Erlang targets
+ERLC = erlc
+ERL = erl
+ERL_FLAGS = -pa .
+
+compile_erlang:
+	$(ERLC) *.erl
+
+run_erlang: compile_erlang
+	$(ERL) $(ERL_FLAGS) -eval "application:start(app_sup_tree_17567c732e4b456e)" -noshell
+
 # Phony targets
-.PHONY: build test clean
+.PHONY: build test clean compile_erlang run_erlang
