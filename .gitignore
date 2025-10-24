@@ -1,28 +1,29 @@
-```
-# Configuration files
-*.ini
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# Editors
-.vscode/
-.idea/
-
+```gitignore
 # Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .Python
+python/
 venv/
+env/
+ENV/
 .venv/
-.env
+.env/
 .env.local
+.env.*
+.envrc
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.coverage.*
+.nox/
+.tox/
+coverage.xml
+*.coverage
+.hypothesis/
+.DS_Store
+Thumbs.db
 ```
