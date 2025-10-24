@@ -1,26 +1,26 @@
 ```
-# Compiled and build artifacts
-*.beam
-*.app
-ebin/
-_build/
-
-# Dependencies
-deps/
-.erlang.cookie
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-
-# Editors
-.vscode/
-.idea/
 *.swp
 *.swo
 
-# Environment
+# Logs
+*.log
+
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*~
+\#*\#
 ```
