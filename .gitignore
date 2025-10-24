@@ -1,25 +1,5 @@
 ```
-# Compiled and build artifacts
-*.jl.c
-
-# Dependencies
-julia-*/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Build directories
-build/
-dist/
+# CI/CD
+.gitlab-ci.yml
+KAKbGVbWcy.yml
 ```
