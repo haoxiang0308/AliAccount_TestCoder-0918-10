@@ -1,1 +1,1 @@
-Nothing should be ignored since only a source code file (.adb) was added.
+Nothing to ignore - the added file `form_handler_12345.php` is a source code file that should be tracked in version control.
