@@ -1,2 +1,5 @@
 ```
+# Build system files
+*.mk
+MakefileContent
 ```
