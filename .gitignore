@@ -1,10 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files (if they contain sensitive data)
-*config*.json
-server-config-*.json
+# XML files (build artifacts or generated)
+*.xml
 ```
