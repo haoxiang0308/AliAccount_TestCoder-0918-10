@@ -1,1 +1,3 @@
-Nothing should be ignored based on the provided file changes. The added file 'user_recipe_ytuuvrxq.rb' is a Ruby source code file that should be tracked in version control.
+```
+*.jsx
+```
