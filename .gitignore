@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.m
-```
+Nothing should be ignored based on the provided file changes. The added file `find_email.pl` is a source code file (Perl script) and should not be ignored.
