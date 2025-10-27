@@ -1,38 +1,27 @@
 ```
-# Compiled and build artifacts
-*.asm
-*.o
-*.obj
-*.out
-build/
-dist/
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-target/
-.gradle/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-*.swo
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# Generated from file changes
+# Thrift generated files
+*.thrift.g
+*.thrift.c
+*.thrift.h
+*.thrift.js
+*.thrift.py
+*.thrift.java
+*.thrift.rb
+*.thrift.php
+*.thrift.go
+*.thrift.perl
+*.thrift.cpp
+*.thrift.st
+*.thrift.csharp
+*.thrift.d
+*.thrift.dart
+*.thrift.js
+*.thrift.lua
+*.thrift.ocaml
+*.thrift.php
+*.thrift.py
+*.thrift.rb
+*.thrift.scala
+*.thrift.swift
 ```
