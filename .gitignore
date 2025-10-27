@@ -1,25 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
+(car.dart is a source file, so no .gitignore content needed)
 
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
+```dart
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
 ```
