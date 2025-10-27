@@ -1,1 +1,1 @@
-Nothing to output - the added file 'HelloWorld.java' is a source code file and should not be ignored.
+Nothing to ignore - the added file 'person_class.rb' is a source code file and should not be added to .gitignore.
