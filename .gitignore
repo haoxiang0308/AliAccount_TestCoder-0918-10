@@ -1,1 +1,38 @@
-Nothing to ignore - the added file 'person_class.rb' is a source code file and should not be added to .gitignore.
+```
+# VBA/Excel related
+*.vba
+*.bas
+*.frm
+*.cls
+
+# Python
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build/dist
+dist/
+build/
+*.egg-info/
+
+# OS
+.DS_Store
+Thumbs.db
+```
