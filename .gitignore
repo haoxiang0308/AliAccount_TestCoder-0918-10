@@ -1,4 +1,25 @@
 ```
-# XML files
-*.xml
+# Compiled and build artifacts
+*.o
+*.obj
+*.ali
+*.out
+
+# Dependencies
+.gpr/
+obj/
+lib/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
