@@ -1,9 +1,1 @@
-```
-# Temporary shell scripts
-*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-```
+Nothing should be ignored based on the provided file changes. The added file 'ypu44ufgpm.py' is a source code file that should be tracked in version control.
