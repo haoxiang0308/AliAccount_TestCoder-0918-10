@@ -1,22 +1,43 @@
 ```
-# Compiled and build artifacts
-*.js.map
-*.js.flow
-*.min.js
-*.bundle.js
-dist/
-build/
-# Dependencies
-node_modules/
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
-# Editors
-.vscode/
-.idea/
-# Environment
+*.temp
+tmp.*
+
+# Environment files
 .env
 .env.local
 *.env.*
+
+# Logs
+*.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# System files
+.DS_Store
+Thumbs.db
 ```
