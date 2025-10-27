@@ -1,9 +1,1 @@
-```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files with unique patterns (to avoid ignoring all JSON files)
-server_settings_*.json
-```
+Nothing to ignore - the added file 'word_freq_counter.pl' is a Perl source code file and should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
