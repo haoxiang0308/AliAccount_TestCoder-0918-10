@@ -1,7 +1,4 @@
 ```
-# Zig toolchain
-zig-*/
+# Generated from file changes
+*.thrift
 ```
-zig-linux-x86_64-0.13.0.tar.xz
-
-zig-linux-x86_64-0.14.0.tar.xz
