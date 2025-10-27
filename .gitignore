@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added file `mysql_connection_12345.php` appears to be a PHP source code file, which should not be ignored.
+```
+# Compiled files
+*.m
+```
