@@ -1,9 +1,9 @@
 ```
 # Compiled and build artifacts
+*.css.map
 *.js.map
-*.js.flow
+*.min.css
 *.min.js
-*.bundle.js
 dist/
 build/
 # Dependencies
@@ -11,12 +11,7 @@ node_modules/
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 # Editors
 .vscode/
 .idea/
-# Environment
-.env
-.env.local
-*.env.*
 ```
