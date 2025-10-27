@@ -1,0 +1,12 @@
+{
+  "name": "express-server",
+  "version": "1.0.0",
+  "description": "Simple Express server",
+  "main": "server_abc123.js",
+  "scripts": {
+    "start": "node server_abc123.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
