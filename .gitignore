@@ -1,1 +1,26 @@
-Nothing to output - the added file 'useCounter.jsx' is a source code file and should not be ignored.
+```yaml
+# Kubernetes manifests
+*.yaml
+*.yml
+
+# If this is a Kubernetes project with potential build artifacts
+build/
+dist/
+*.log
+*.tmp
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
