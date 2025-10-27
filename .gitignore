@@ -1,4 +1,1 @@
-```
-node_modules/
-package-lock.json
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a Kotlin source file (.kt) which is a source code file that should not be ignored.
