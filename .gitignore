@@ -1,1 +1,8 @@
-Nothing to ignore - the added file 'person_class.rb' is a source code file and should not be added to .gitignore.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+find_max
+result_*.txt
+```
