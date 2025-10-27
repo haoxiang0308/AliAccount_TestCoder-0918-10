@@ -1,9 +1,37 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# PHP compiled files
+*.phpc
+*.php~
 
-# Executables
-find_max
+# Cache and temporary files
+*.tmp
+*.temp
+*.cache
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+dist/
+build/
+*.phar
+
+# Dependency directories
+vendor/
+composer.lock
+
+# System files
+.DS_Store
+Thumbs.db
 ```
