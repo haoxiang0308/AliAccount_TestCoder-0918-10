@@ -1,31 +1,9 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
+# Configuration files with unique patterns (to avoid ignoring all JSON files)
+server_settings_*.json
 ```
