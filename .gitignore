@@ -1,4 +1,5 @@
 ```
-# Compiled files
-*.m
+# Database files
+*.db
+sample_database.db
 ```
