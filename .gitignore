@@ -1,31 +1,5 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+(service-config.yaml is a source/config file, so no ignores needed)
 
-# Dependencies
-vendor/
-*.mod
-*.sum
+```yaml
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# Go-specific
-*.exe
-*.dll
-*.so
-*.a
 ```
