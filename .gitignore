@@ -1,4 +1,19 @@
 ```
-# GraphQL schema files (if auto-generated)
-*_schema_*.graphql
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
 ```
