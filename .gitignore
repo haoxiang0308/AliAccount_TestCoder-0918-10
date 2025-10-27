@@ -1,17 +1,27 @@
 ```
-# Lua build artifacts
-*.luac
-
-# Dependencies
-lua_modules/
-?.rockspec
+# Compiled and build artifacts
+*.asm
+*.o
+*.obj
+*.out
 build/
 dist/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+*.swo
 
 # Environment
 .env
@@ -21,11 +31,6 @@ dist/
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
 
 # System files
 .DS_Store
