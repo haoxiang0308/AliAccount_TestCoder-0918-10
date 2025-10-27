@@ -1,9 +1,37 @@
 ```
-# Temporary shell scripts
-*.sh
+# Compiled and build artifacts
+*.tsbuildinfo
+*.js
+*.js.map
+dist/
+build/
+coverage/
+
+# Dependencies
+node_modules/
+.pnp.cjs
+.pnp.loader.mjs
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# TypeScript specific
+*.tsbuildinfo
 ```
