@@ -1,4 +1,4 @@
 ```
-# JSON files generated at runtime
-*.json
+# Configuration files
+*.hcl
 ```
