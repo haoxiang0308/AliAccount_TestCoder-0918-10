@@ -1,4 +1,40 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Configuration and deployment files
+*.yml
+*.yaml
+
+# Serverless framework
+.serverless/
+.sls/
+.serverless_plugins/
+
+# Environment and temporary files
+.env
+.env.local
+.env.*
+*.tmp
+*.log
+
+# Dependencies and build artifacts (if any)
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.venv/
+venv/
+.env/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
