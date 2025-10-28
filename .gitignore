@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided changes. The only file added is `mergeLists.hs`, which is a Haskell source file and should not be ignored.
+```markdown
+# No build artifacts, dependencies, or temp files detected
+# Only markdown files added, no ignores needed
+```
