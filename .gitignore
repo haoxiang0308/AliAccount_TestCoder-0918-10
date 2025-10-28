@@ -1,4 +1,21 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.sol~
+
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
