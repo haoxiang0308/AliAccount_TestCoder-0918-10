@@ -1,4 +1,4 @@
 ```
-# Database/query files
-*.sql
+# CI/CD
+.github/
 ```
