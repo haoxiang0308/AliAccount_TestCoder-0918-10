@@ -1,3 +1,27 @@
-Nothing should be ignored in this case, as only a source code file (`Greeting.java`) was added without any build artifacts, dependencies, or temporary files.
+```
+# Compiled and build artifacts
+*.vcd
+*.vvp
+*.bin
+*.out
+*.obj
+*.o
 
-(empty output)
+# Dependencies
+lib/
+deps/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Simulation and build outputs
+sim/
+build/
+target/
+```
