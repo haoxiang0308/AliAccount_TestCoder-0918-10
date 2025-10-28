@@ -1,21 +1,5 @@
-```
-# Compiled and build artifacts
-*.sol~
+(data_service_abc123.ts is a source file, so no .gitignore rules needed)
 
-# Dependencies
-node_modules/
+```ts
 
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
 ```
