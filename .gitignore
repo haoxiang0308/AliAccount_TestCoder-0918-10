@@ -1,1 +1,31 @@
-Nothing to output - the added file 'c1vxt3n9.jsx' appears to be a source code file (JSX), and there are no build artifacts, dependencies, or temporary files in the changes that would warrant adding to .gitignore.
+```
+# Compiled and build artifacts
+*.cm
+*.o
+*.obj
+*.out
+
+# Dependencies
+.opam/
+.dune/
+_jbuild/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# OCaml specific
+*.annot
+*.cmt
+*.cmti
+*.cmi
+*.cmx
+*.exe
+*.byte
+```
