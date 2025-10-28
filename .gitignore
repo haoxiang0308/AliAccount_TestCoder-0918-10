@@ -1,6 +1,25 @@
 ```
-*.csproj.user
-*.userosscache
-*.sln.docstates
-*.user
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+deps/
+.crystal/
+.sass-cache/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
