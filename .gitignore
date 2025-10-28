@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file 'RandomClassName.java' is a source code file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.pl~
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
+```
