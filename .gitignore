@@ -1,1 +1,4 @@
-Nothing to ignore - the added file 'person_class.rb' is a source code file and should not be added to .gitignore.
+```
+# Docker
+docker-compose-*.yml
+```
