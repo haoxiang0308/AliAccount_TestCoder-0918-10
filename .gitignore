@@ -1,4 +1,7 @@
 ```
+# Prolog related
+*.pl~
+*.pl.bak
 # Compiled and build artifacts
 *.pyc
 *.o
@@ -9,7 +12,6 @@
 *.so
 *.a
 *.out
-
 # Dependencies
 node_modules/
 venv/
@@ -21,31 +23,25 @@ dist/
 build/
 target/
 .gradle/
-
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
-
 # Environment
 .env
 .env.local
 *.env.*
-
 # Editors
 .vscode/
 .idea/
-
 # System files
 .DS_Store
 Thumbs.db
-
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
 # Compressed files
 *.zip
 *.gz
