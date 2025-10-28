@@ -1,5 +1,40 @@
 ```
-# Database files
-*.db
-sample_database.db
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Go-specific
+*.exe
+*.dll
+*.so
+*.a
+*.dylib
+*.jar
+*.war
+*.zip
+*.tar.gz
+*.tar.xz
 ```
