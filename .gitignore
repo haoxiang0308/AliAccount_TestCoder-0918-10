@@ -1,37 +1,5 @@
-*.pl~*
-*.plx~*
-*.pm~*
-*.pod~*
-*.t~*
+(date-formatter.pipe.ts is a source file, so no ignores needed)
 
-# Backup files
-*~
-*.bak
-*.old
-*.orig
+```ts
 
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Perl-specific
-*.al
-*.ix
-*.bs
-*.so
-*.dll
-*.exe
-*.out
-
-# Directories
-blib/
-lib/
-pm_to_blib/
-Makefile
-Makefile.old
-cover_db/
-.inc/
-_build/
-local/
-nwhsz2ezs4.pl.bak
+```
