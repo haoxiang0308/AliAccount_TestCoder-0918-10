@@ -1,6 +1,1 @@
-```
-*.csproj.user
-*.userosscache
-*.sln.docstates
-*.user
-```
+Nothing should be ignored based on the provided file changes. The added files (`my_gen_server.erl` and `sset1ZPu.erl`) are source code files that should be tracked in version control.
