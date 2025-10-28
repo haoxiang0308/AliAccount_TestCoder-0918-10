@@ -1,45 +1,36 @@
-```rust
+```
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
-target/
+*.hi
+*.dyn_o
+*.dyn_hi
 
 # Dependencies
-Cargo.lock
-**/vendor/
-**/deps/
+.stack-work/
+.cabal-sandbox/
+dist/
+dist-newstyle/
+node_modules/
+.venv/
+venv/
+__pycache__/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# OS generated files
+# System files
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Rust specific
-**/target/
-Cargo.lock
+# Environment
+.env
+.env.local
+*.env.*
 ```
