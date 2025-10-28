@@ -1,1 +1,40 @@
-Nothing should be ignored based on the provided file changes. The only added file is `mysql_select_b15ec005.py`, which is a Python source file and should not be ignored.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.hi
+*.o-boot
+*.dyn_o
+*.dyn_hi
+dist/
+build/
+# Dependencies
+.venv/
+venv/
+node_modules/
+cabal-dist/
+dist-newstyle/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Environment
+.env
+.env.local
+*.env.*
+# Editors
+.vscode/
+.idea/
+# Haskell specific
+.hie
+*.dump-*
+*.eventlog
+*.prof
+*.vix
+*.tix
+*.mix
+*.cache
+*.cache/
+```
