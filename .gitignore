@@ -1,17 +1,19 @@
 ```
-# Compiled and build artifacts
-*.css.map
-*.js.map
-*.min.css
-*.min.js
-dist/
-build/
-# Dependencies
-node_modules/
-# Logs and temp files
+# Jenkins artifacts
 *.log
 *.tmp
+*.out
+
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
