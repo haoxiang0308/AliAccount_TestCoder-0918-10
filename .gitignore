@@ -1,15 +1,45 @@
-```
+```rust
 # Compiled and build artifacts
-*.css.map
-*.js.map
-*.min.css
-*.min.js
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+target/
+
 # Dependencies
-node_modules/
+Cargo.lock
+**/vendor/
+**/deps/
+
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Rust specific
+**/target/
+Cargo.lock
 ```
