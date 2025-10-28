@@ -1,37 +1,46 @@
-*.pl~*
-*.plx~*
-*.pm~*
-*.pod~*
-*.t~*
-
-# Backup files
-*~
-*.bak
-*.old
-*.orig
-
-# Temporary files
-*.tmp
-*.temp
-*.log
-
-# Perl-specific
-*.al
-*.ix
-*.bs
-*.so
-*.dll
-*.exe
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
 *.out
 
-# Directories
-blib/
+# Dependencies
 lib/
-pm_to_blib/
-Makefile
-Makefile.old
-cover_db/
-.inc/
-_build/
-local/
-nwhsz2ezs4.pl.bak
+target/
+build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.so
+*.egg-info/
+dist/
+```
