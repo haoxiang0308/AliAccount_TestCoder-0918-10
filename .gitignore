@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored in this case, as only a single Python source file (`h6epl2z1oh.py`) was added without any build artifacts, dependencies, or temporary files.
