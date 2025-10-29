@@ -1,13 +1,11 @@
 ```
-# Database files
-*.db
-
-# Python compiled files
-*.pyc
-__pycache__/
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.backup
+*.lock.hcl
 ```
