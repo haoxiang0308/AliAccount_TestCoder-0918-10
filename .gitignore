@@ -1,5 +1,31 @@
-(data_service_abc123.ts is a source file, so no .gitignore rules needed)
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
 
-```ts
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
 
+# Dependencies and build directories
+lib/
+libs/
+inst/lib/
+src/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.Rhistory
+.RData
+.Rproj.user/
 ```
