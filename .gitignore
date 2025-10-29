@@ -1,4 +1,39 @@
 ```
-*.sh.swp
-*.sh~
+# Dependencies
+node_modules/
+
+# Package lock file
+package-lock.json
+
+# Build artifacts
+dist/
+build/
+*.js.map
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Test files
+*.test.js
+
+# System files
+.DS_Store
+Thumbs.db
 ```
