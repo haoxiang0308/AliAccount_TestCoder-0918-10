@@ -1,4 +1,1 @@
-```
-*.sh.swp
-*.sh~
-```
+Nothing should be ignored based on the provided file changes. The added file `math_functions_d9327abf.ml` appears to be a source code file that should be tracked in version control.
