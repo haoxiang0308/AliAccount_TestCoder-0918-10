@@ -1,39 +1,20 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+# System files
+Thumbs.db
+.DS_Store
 
-# Dependencies
-vendor/
-*.mod
-*.sum
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Distribution artifacts
-dist/
-build/
-bin/
+# PowerShell specific
+*.ps1
 ```
