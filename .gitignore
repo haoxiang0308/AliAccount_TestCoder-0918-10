@@ -1,12 +1,1 @@
-```
-# Terraform files
-*.tfstate
-*.tfstate.*
-*.tfvars
-*.tfplan
-.terraform/
-.terraform.lock.hcl
-
-# Configuration files
-*.hcl
-```
+Nothing should be ignored based on the provided file changes. The added file 'check_even.ml' is a source code file that should be tracked in version control.
