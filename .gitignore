@@ -1,40 +1,23 @@
 ```
 # Compiled and build artifacts
-*.plc
-*.plx
-*.pmc
-*.p6c
-*.p6l
-*.nqp
+*.pyc
+__pycache__/
 
 # Dependencies
-local/lib/perl5/
-lib/
-blib/
+.venv/
+venv/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-*.bak
-*.old
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# Distribution and packaging
-dist/
-build/
-cover_db/
-*.tar.gz
-*.zip
-
-# Perl-specific
-*.out
-*.stackdump
-*.core
-core.*
 ```
