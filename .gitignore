@@ -1,9 +1,58 @@
 ```
-# Environment files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dll
+*.exe
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.ENV
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+*.tmp
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
+!.env.example
 
-# Configuration files with unique patterns (to avoid ignoring all JSON files)
-server_settings_*.json
+# Logs
+*.log
+
+# Build directories
+build/
+dist/
+*.egg
+*.egg-info/
+.dSYM/
 ```
