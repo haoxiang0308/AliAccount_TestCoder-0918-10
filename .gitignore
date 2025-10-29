@@ -1,4 +1,20 @@
-```markdown
-# No build artifacts, dependencies, or temp files detected
-# Only markdown files added, no ignores needed
+```
+# Logs and temp files
+*.log
+
+# Perl temporary files
+*.pl~
+*.plx~
+*.pm~
+*.t~
+
+# Backup files
+*~
+\#*\#
+*.bak
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
