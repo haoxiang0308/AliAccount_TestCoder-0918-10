@@ -1,0 +1,9 @@
+日志文件: /workspace/test.log
+总错误数: 4
+分析时间: Wed Oct 29 12:39:23 2025
+
+错误详情:
+  2023-01-01 10:05:22 ERROR Database connection failed
+  2023-01-01 10:07:33 ERROR Failed to process request
+  2023-01-01 10:09:22 ERROR Authentication failed
+  2023-01-01 10:11:30 FATAL System shutdown
