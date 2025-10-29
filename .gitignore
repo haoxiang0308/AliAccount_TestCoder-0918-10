@@ -1,1 +1,7 @@
-Nothing needs to be added to .gitignore for this change list. The file 'ancestry_relations.pl' is a source code file (Perl script) that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+```
