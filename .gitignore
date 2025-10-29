@@ -1,1 +1,23 @@
-Nothing should be ignored based on the provided file changes. The added file `aExhDqjIi7Zt.service.ts` is a TypeScript source file that should be tracked in version control.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+```
