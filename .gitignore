@@ -1,53 +1,26 @@
 ```
-# Database files
-*.db
+# Compiled and build artifacts
+*.beam
+*.app
+*.o
+*.obj
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+# Dependencies
+_deps/
+_rebar3/
+ebin/
 
-# Environment
-.venv/
-venv/
-.env
-.env.local
-.env.*
-
-# Logs
+# Logs and temp files
 *.log
-
-# Temporary files
 *.tmp
-*.temp
+*.swp
 
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build artifacts
-build/
-dist/
-target/
-*.o
-*.obj
-*.out
-*.exe
-*.dll
-*.so
-*.a
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Dependency directories
-node_modules/
-.mypy_cache/
-.pytest_cache/
-.gradle/
+# Environment
+.env
+.env.local
+*.env.*
 ```
