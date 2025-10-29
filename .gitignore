@@ -1,1 +1,50 @@
-Nothing should be ignored based on the provided file changes. The added file 'zohwksgaqc.py' is a source code file that should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.auxlock
+*.xdv
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Build directories
+build/
+_dist/
+_output/
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+```
