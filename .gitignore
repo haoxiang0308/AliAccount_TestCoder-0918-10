@@ -1,8 +1,10 @@
 ```
-# Temp files
+# Temporary files
 *.tmp
-*.sh
+temp_*.txt
+*.swp
+*.swo
 
-# Logs
-*.log
+# PowerShell scripts (if not part of source)
+script_*.ps1
 ```
