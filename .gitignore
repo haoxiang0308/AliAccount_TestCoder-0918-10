@@ -1,11 +1,1 @@
-```
-# Terraform
-*.tfstate
-*.tfstate.*
-*.tfvars
-.terraform/
-terraform.tfstate
-terraform.tfstate.backup
-*.backup
-*.lock.hcl
-```
+Nothing to output - the change list contains only a Ruby source file (.rb) which should not be ignored.
