@@ -1,4 +1,1 @@
-```
-*.nim
-tmp.*.nim
-```
+Nothing should be ignored based on the provided file changes. The added file `linear_regression_1s886xa8.py` is a source code file that should be tracked in version control.
