@@ -1,27 +1,15 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.vvp
-*.bin
-*.out
-*.obj
-*.o
-
-# Dependencies
-lib/
-deps/
-
-# Logs and temp files
+# LaTeX build artifacts
+*.aux
 *.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Simulation and build outputs
-sim/
-build/
-target/
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
 ```
