@@ -1,4 +1,7 @@
 ```
-# Compiled and build artifacts
-*.cr
+# Executables
+max_finder
+
+# Output files
+*.txt
 ```
