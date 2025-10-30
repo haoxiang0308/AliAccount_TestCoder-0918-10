@@ -1,50 +1,36 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.synctex.gz
-*.fls
-*.fdb_latexmk
-*.auxlock
-*.xdv
+# PHP related
+*.php~
 
 # Temporary files
 *.tmp
-*.swp
-*~
+*.temp
 
-# Build directories
-build/
-_dist/
-_output/
+# Logs
+*.log
 
-# Environment files
+# Environment
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
+# Editor/IDE files
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Logs
-*.log
+# Dependencies
+vendor/
+node_modules/
+composer.lock
 
-# OS
+# Build artifacts
+dist/
+build/
+*.phar
+
+# System files
 .DS_Store
 Thumbs.db
 ```
