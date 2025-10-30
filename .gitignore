@@ -1,7 +1,5 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
-
-# Compressed archives
-*.tar.xz
+# JSON files that appear to be build artifacts or temporary files
+2e55ac4fac646435.json
+api_response.json
 ```
