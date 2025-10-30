@@ -3,11 +3,15 @@
 *.o
 *.obj
 *.out
+*.a
+*.so
+*.dll
+*.exe
 
 # Dependencies
-julia-*/
-*.jl.cov
-*.jl.mem
+vendor/
+*.mod
+*.sum
 
 # Logs and temp files
 *.log
@@ -18,7 +22,14 @@ julia-*/
 .vscode/
 .idea/
 
-# System files
-.DS_Store
-Thumbs.db
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+.coverage
+
+# Distribution
+dist/
+build/
+bin/
 ```
