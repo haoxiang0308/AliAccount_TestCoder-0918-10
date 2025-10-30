@@ -11,40 +11,35 @@
 *.idx
 *.ind
 *.ilg
-*.pdf
 *.dvi
 *.ps
+*.pdf
 *.synctex.gz
 *.fls
 *.fdb_latexmk
-*.auxlock
-*.xdv
+*.pdfsync
+*.run.xml
+*.bcf
+*.ist
+*.xwm
+*.xwb
 
-# Temporary files
-*.tmp
+# Editor/IDE files
+.vscode/
+.idea/
 *.swp
-*~
+*.swo
+*.tmp
 
-# Build directories
-build/
-_dist/
-_output/
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Environment files
 .env
 .env.local
 *.env.*
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs
-*.log
-
-# OS
-.DS_Store
-Thumbs.db
 ```
