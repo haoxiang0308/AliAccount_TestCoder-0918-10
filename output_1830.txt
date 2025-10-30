@@ -1,0 +1,10 @@
+Worker 2 processou o job 2
+Worker 1 processou o job 1
+Worker 3 processou o job 3
+Worker 3 processou o job 6
+Worker 2 processou o job 4
+Worker 1 processou o job 5
+Worker 2 processou o job 8
+Worker 3 processou o job 7
+Worker 2 processou o job 10
+Worker 1 processou o job 9
