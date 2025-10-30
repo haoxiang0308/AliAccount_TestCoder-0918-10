@@ -1,4 +1,4 @@
 ```
-# Terraform files
-*.tf
+# Docker-related
+Dockerfile.go-app
 ```
