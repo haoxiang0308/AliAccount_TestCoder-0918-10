@@ -17,13 +17,19 @@ venv/
 .venv/
 .env
 .env.local
-.env.*
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
 
 # Editors
 .vscode/
@@ -37,6 +43,15 @@ Thumbs.db
 coverage/
 htmlcov/
 .coverage
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg-info/
 
 # Compressed files
 *.zip
