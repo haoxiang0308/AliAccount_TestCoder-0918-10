@@ -1,19 +1,4 @@
 ```
-# Zig build artifacts and dependencies
-zig-*/
-zig*.tar.xz
-*.zig
-
-# Build directories
-build/
-dist/
-
-# Temporary files
-*.tmp
-*.temp
-
-# Environment files
-.env
-.env.local
-*.env.*
+# Compiled and build artifacts
+*.m
 ```
