@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop",
+    "precio": 1200.00,
+    "categoria": "Electrónica",
+    "descripcion": "Laptop de alta gama con procesador i7"
+  },
+  {
+    "id": 2,
+    "nombre": "Teléfono móvil",
+    "precio": 800.00,
+    "categoria": "Electrónica",
+    "descripcion": "Teléfono inteligente con pantalla OLED"
+  },
+  {
+    "id": 3,
+    "nombre": "Libro",
+    "precio": 25.00,
+    "categoria": "Educación",
+    "descripcion": "Libro de programación en JavaScript"
+  },
+  {
+    "id": 4,
+    "nombre": "Auriculares",
+    "precio": 150.00,
+    "categoria": "Electrónica",
+    "descripcion": "Auriculares inalámbricos con cancelación de ruido"
+  },
+  {
+    "id": 5,
+    "nombre": "Mesa de escritorio",
+    "precio": 200.00,
+    "categoria": "Muebles",
+    "descripcion": "Mesa ergonómica para oficina"
+  }
+]
