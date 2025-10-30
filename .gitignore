@@ -1,1 +1,5 @@
-(empty)
+```
+# Temporary and backup scripts
+*.sh
+!backup_script.sh
+```
