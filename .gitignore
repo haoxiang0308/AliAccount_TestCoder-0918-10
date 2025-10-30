@@ -1,52 +1,53 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Editor/IDE files
-.vscode/
-.idea/
+# Julia build artifacts and cache
+*.ji
+*.jl.c
+*.jl.o
+*.jl.so
+*.jl.dll
+*.jl.dylib
+lib/
+deps/
+.julia/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+*.exe
+*.out
+*.obj
+*.a
+*.lib
+*.class
+*.jar
+*.war
+*.ear
 *.swp
 *.swo
-
-# Dependency directories
+*.tmp
+*.log
+*.env
+*.env.local
+*.env.*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
 node_modules/
 venv/
 .venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
 build/
+dist/
 target/
 .gradle/
-
-# Compiled files
-*.pyc
-*.class
-*.o
-*.exe
-*.dll
-*.so
-*.a
-*.obj
-*.out
-
-# Compressed files
+.mypy_cache/
+.pytest_cache/
+coverage/
+htmlcov/
+.coverage
 *.zip
 *.gz
 *.tar
