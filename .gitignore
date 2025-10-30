@@ -1,1 +1,23 @@
-Nothing should be ignored since the added files are source code files (.js) and not build artifacts, dependencies, or temporary files.
+```
+# Generated files
+gen-py/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+```
