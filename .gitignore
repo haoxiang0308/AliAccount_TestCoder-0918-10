@@ -1,5 +1,1 @@
-# Configuration and system files
-*.env
-*.env.local
-*.env.*
-server_config_*.toml
+(empty)
