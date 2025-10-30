@@ -1,7 +1,26 @@
 ```
-# Executables
-max_finder
+# XML metadata files
+*.xml
 
-# Output files
-*.txt
+# Python compiled files
+*.pyc
+__pycache__/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
 ```
