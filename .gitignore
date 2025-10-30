@@ -1,1 +1,5 @@
-Nothing to ignore - the added file 'person_class.rb' is a source code file and should not be added to .gitignore.
+```
+# Temp files
+*.tmp
+running_services_*.txt
+```
