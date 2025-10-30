@@ -1,47 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-
 # Environment
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
 # Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Dependencies
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-.coverage
-coverage/
-htmlcov/
-dist/
-build/
-target/
-.gradle/
-julia-*/
-zig*/
-
-# System files
-.DS_Store
-Thumbs.db
+# Editors
+.vscode/
+.idea/
 
 # Compressed files
 *.zip
