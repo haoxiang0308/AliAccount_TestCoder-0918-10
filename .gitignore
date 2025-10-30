@@ -1,16 +1,13 @@
 ```
 # Compiled and build artifacts
-*.ji
+*.class
 *.o
 *.obj
 *.out
 
 # Dependencies
-.julia/
-.julia_packages/
-deps/
-dist/
-build/
+target/
+.libs/
 
 # Logs and temp files
 *.log
@@ -18,10 +15,11 @@ build/
 *.swp
 
 # Editors
-.julia/config/
-.julia/logs/
+.vscode/
+.idea/
 
-# Package manager
-Manifest.toml
-Project.toml.bak
+# Environment
+.env
+.env.local
+*.env.*
 ```
