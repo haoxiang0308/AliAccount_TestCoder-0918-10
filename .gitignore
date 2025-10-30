@@ -1,4 +1,1 @@
-```
-# JSON files
-*.json
-```
+Nothing should be ignored based on the provided file changes. The added file '6rb67jjxjl.jl' is a Julia source code file and should not be ignored.
