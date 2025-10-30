@@ -1,1 +1,26 @@
-Nothing to output - the change list contains only a Ruby source file (.rb) which should not be ignored.
+# R-specific files
+*.Rproj.user/
+*.Rhistory
+*.RData
+.Rprofile
+.Renviron
+.Rbuildignore
+# Compiled files
+*.o
+*.so
+*.dll
+# Dependencies
+renv/
+packrat/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+# Editors
+.Rproj
+.Rproj.user/
+.vscode/
+.idea/
+# System files
+.DS_Store
+Thumbs.db
