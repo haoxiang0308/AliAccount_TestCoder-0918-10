@@ -1,50 +1,52 @@
 ```
-# Compiled files
-*.csproj.user
-*.userosscache
-*.userprefs
-*.sln.docstates
-*.user
-*.unity
-*.meta
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.exe
+*.dll
+*.so
+*.a
+*.out
 
-# Build results
-Build/
-Builds/
-Library/
-Logs/
-Temp/
-Obj/
-Intermediate/
-Bin/
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
 
-# Visual Studio
-.vs/
-*.userprefs
-*.suo
-*.user
-*.sln.docstates
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
 
-# Unity specific
-Assets/AssetStoreTools*
-ProjectSettings/
-Packages/manifest.json
-Packages/packages-lock.json
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Environment
-.env
-.env.local
-.env.*
-!.env.example
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
-# Logs
-*.log
-*.tmp
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+.mypy_cache/
+.pytest_cache/
 
 # Compressed files
 *.zip
