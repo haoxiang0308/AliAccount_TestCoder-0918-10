@@ -1,5 +1,12 @@
 ```
-# Temporary and backup scripts
-*.sh
-!backup_script.sh
+*.pyc
+__pycache__/
+*.tmp
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+.env
+.env.local
+.env.*
 ```
