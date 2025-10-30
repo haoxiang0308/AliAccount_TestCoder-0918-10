@@ -1,23 +1,36 @@
 ```
-# Zig build artifacts and dependencies
-zig-*/
-*.zig
-*.tar.xz
+# Puppet files
+*.pp
+*.rb
 
-# Temporary files
+# Configuration files
+*.conf
+*.erb
+
+# Environment and temporary files
+.env
+.env.local
 *.tmp
 *.log
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
-*.swp
-*.swo
+
+# Dependencies and build artifacts
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # System files
 .DS_Store
@@ -46,5 +59,4 @@ Thumbs.db
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
 ```
