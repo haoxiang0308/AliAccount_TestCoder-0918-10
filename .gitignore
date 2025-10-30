@@ -1,41 +1,15 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.a
-*.so
-*.dll
-*.exe
-
-# Dependencies
-.Packages/
-build/
-dist/
-DerivedData/
-*.xcodeproj/
-*.xcworkspace/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
+# Environment files
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Temporary and random files
+*.tmp
+*$random_name*
+*"servers_$(date*
 
-# System files
-.DS_Store
-Thumbs.db
-
-# Swift specific
-*.swiftmodule
-*.swiftdo
-*.swo
+# Configuration files that might be auto-generated
+*.toml.swp
+*.toml~
 ```
