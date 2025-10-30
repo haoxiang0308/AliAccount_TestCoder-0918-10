@@ -1,20 +1,21 @@
 ```
+# Compiled and build artifacts
+*.beam
+*.o
+*.obj
+ebin/
+_build/
 # Dependencies
-node_modules/
-# Package manager
-package-lock.json
-# Temporary files
+deps/
+# Logs and temp files
+*.log
 *.tmp
 *.swp
-*.log
-# Environment
-.env
-.env.local
-.env.*
 # Editors
 .vscode/
 .idea/
-# OS generated files
-.DS_Store
-Thumbs.db
+# Environment
+.env
+.env.local
+*.env.*
 ```
