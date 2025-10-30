@@ -1,4 +1,21 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Puppet related
+*.pp.bak
+*.pp~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
 ```
+
+Wait, let me reconsider. The only file added is `nginx_install.pp` which appears to be a Puppet manifest file. This is a source code file, not a build artifact or temporary file. No build artifacts, dependencies, or temporary files are present in the changes.
+
+(empty)
