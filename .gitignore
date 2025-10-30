@@ -1,3 +1,5 @@
 ```
-variable_config_abc123.hcl
+*.pyc
+__pycache__/
+*.png
 ```
