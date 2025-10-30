@@ -1,14 +1,1 @@
-```
-# Gradle
-.gradle/
-build/
-
-# Dependencies
-gradle-7.6/
-
-# Compressed files
-*.zip
-
-# Logs
-*.log
-```
+Nothing should be ignored based on the provided file changes, as they are only HTML files which are source code files.
