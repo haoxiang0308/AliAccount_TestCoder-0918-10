@@ -1,4 +1,11 @@
 ```
-.random_test_name
-test_r5lsn76i.js
+# R-specific ignores
+.Rproj.user/
+.Rhistory
+.Rdata
+*.RData
+*.rds
+*.Rds
+*.qmd
+*.html
 ```
