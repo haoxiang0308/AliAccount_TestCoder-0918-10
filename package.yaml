@@ -1,0 +1,19 @@
+name: haskell-input-saver
+version: 0.1.0.0
+license: MIT
+author: "AI Assistant"
+maintainer: "assistant@example.com"
+copyright: "2023 AI Assistant"
+
+dependencies:
+  - base >= 4.7 && < 5
+  - random
+  - time
+
+executables:
+  haskell-input-saver:
+    main: Main.hs
+    source-dirs: .
+    ghc-options:
+      - -Wall
+      - -O2

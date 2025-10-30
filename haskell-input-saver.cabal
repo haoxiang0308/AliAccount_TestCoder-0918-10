@@ -1,0 +1,29 @@
+cabal-version: 1.12
+
+-- This file has been generated from package.yaml by hpack version 0.38.1.
+--
+-- see: https://github.com/sol/hpack
+
+name:           haskell-input-saver
+version:        0.1.0.0
+author:         AI Assistant
+maintainer:     assistant@example.com
+copyright:      2023 AI Assistant
+license:        MIT
+build-type:     Simple
+
+executable haskell-input-saver
+  main-is: Main.hs
+  other-modules:
+      ASsEgmnENk
+      IeRPZMPppt
+      SimpleTest
+      Paths_haskell_input_saver
+  hs-source-dirs:
+      ./
+  ghc-options: -Wall -O2
+  build-depends:
+      base >=4.7 && <5
+    , random
+    , time
+  default-language: Haskell2010

@@ -1,1 +1,36 @@
-Nothing should be ignored based on the provided file changes. The added file 'IeRPZMPppt.hs' is a source code file (Haskell), and there are no build artifacts, dependencies, or temporary files in the changes list that require ignoring.
+```
+# Haskell/Stack build artifacts
+.stack-work/
+dist/
+build/
+*.hi
+*.o
+*.dyn_o
+*.so
+*.dylib
+*.dll
+
+# Dependencies
+.stack-work/pantry/
+.stack-work/install/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+```
