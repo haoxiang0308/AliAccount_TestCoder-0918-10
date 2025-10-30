@@ -1,1 +1,20 @@
-Nothing to ignore - the added file '6f8b2c94b5bccaef.kt' is a source code file (.kt extension indicates Kotlin) and there are no build artifacts, dependencies, or temporary files in the changes that require ignoring.
+```
+# Dependencies
+node_modules/
+# Package manager
+package-lock.json
+# Temporary files
+*.tmp
+*.swp
+*.log
+# Environment
+.env
+.env.local
+.env.*
+# Editors
+.vscode/
+.idea/
+# OS generated files
+.DS_Store
+Thumbs.db
+```
