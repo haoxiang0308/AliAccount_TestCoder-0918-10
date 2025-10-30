@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing should be ignored based on the provided file changes. The added files (README.md and random_file_writer.hs) are source/config files that should be tracked in version control.
