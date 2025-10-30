@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file `circle_area_12345.f90` is a source code file that should be tracked in version control.
+```
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+
+# Temp files
+*.tmp
+*.temp
+
+# Logs
+*.log
+```
