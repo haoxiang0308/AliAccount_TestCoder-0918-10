@@ -1,25 +1,4 @@
 ```
-# Dart tooling
-.dart_tool/
-# Temporary files
-*.tmp
-*.temp
-# Generated files
-*.g.dart
-*.freezed.dart
-*.config.dart
-# Environment
-.env
-.env.local
-.env.*
-# Logs
-*.log
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-# OS generated files
-.DS_Store
-Thumbs.db
+# Compiled files
+*.m
 ```
