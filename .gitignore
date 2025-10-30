@@ -1,25 +1,4 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.hi
-*.dyn_o
-
-# Dependencies
-.stack-work/
-.cabal-sandbox/
-cabal-dev/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
+# VBA files are source code - don't ignore them
+# The added .vba files are source code and should be tracked
 ```
