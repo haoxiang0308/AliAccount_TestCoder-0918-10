@@ -1,1 +1,20 @@
-Nothing should be ignored based on the provided file changes. The added files (`pymongo_insert_script.py` and `x24g3oo1m7.py`) are Python source code files, which should not be ignored according to the rules.
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+```
