@@ -1,13 +1,5 @@
 ```
-# Temporary and generated files
-*.tmp
-*.temp
+# JSON files that appear to be data/config files
+# (not ignoring since they appear to be source/config files)
 
-# Environment files
-.env.local
-.env
-
-# Docker related
-.dockerenv
-!docker-compose*.yml
 ```
