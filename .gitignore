@@ -1,47 +1,8 @@
 ```
-# Environment
-.env
-.env.local
-*.env.*
-
-# Logs
-*.log
-
-# Editor/IDE
-.vscode/
-.idea/
-*.swp
-*.swo
+# Temp files
 *.tmp
-
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.jekyll-cache/
-.sass-cache/
-coverage/
-htmlcov/
-.coverage
+*~
 
 # Build artifacts
-dist/
-build/
-target/
-*.out
-*.exe
-*.dll
-*.so
-*.a
-*.class
-*.pyc
-*.o
-*.obj
-
-# System files
-.DS_Store
-Thumbs.db
+Makefile_*
 ```
