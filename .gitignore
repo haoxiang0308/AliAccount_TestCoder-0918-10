@@ -1,14 +1,21 @@
-```
-# Environment files
+```yaml
+# Configuration files
+*.yml
+*.yaml
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
 .env
 .env.local
 *.env.*
 
-# Temporary and cache files
-*.tmp
-*.swp
-*.swo
-*.log
+# Editors
+.vscode/
+.idea/
 
 # Dependencies
 node_modules/
@@ -19,32 +26,30 @@ __pycache__/
 .pytest_cache/
 .julia/
 zig*/
-target/
-.gradle/
+julia-*/
 
-# Compiled and build artifacts
+# Build artifacts
+dist/
+build/
+target/
 *.pyc
 *.class
 *.o
+*.obj
 *.exe
 *.dll
 *.so
 *.a
-*.obj
 *.out
-dist/
-build/
-coverage/
-htmlcov/
-.coverage
-
-# Editor/IDE files
-.vscode/
-.idea/
 
 # System files
 .DS_Store
 Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 
 # Compressed files
 *.zip
