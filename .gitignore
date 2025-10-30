@@ -1,1 +1,5 @@
-Nothing should be ignored based on the provided file changes. The added file 'check_even.ml' is a source code file (.ml extension indicates OCaml source code) and should not be ignored. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Puppet related
+*.pp.bak
+*.pp~
+```
