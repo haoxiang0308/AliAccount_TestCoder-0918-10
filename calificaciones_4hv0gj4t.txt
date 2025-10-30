@@ -1,0 +1,5 @@
+Matemáticas:8.5
+Español:9.0
+Ciencias:7.8
+Historia:8.2
+Inglés:9.5
