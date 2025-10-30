@@ -1,7 +1,23 @@
 ```
-# Executables
-max_finder
-
-# Output files
-*.txt
+# Compiled and build artifacts
+*.beam
+*.app
+*.so
+*.o
+*.obj
+ebin/
+_build/
+# Dependencies
+deps/
+_releases/
+# Logs and temp files
+*.log
+erl_crash.dump
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# OTP specific
+*.plt
 ```
