@@ -3,15 +3,11 @@
 *.o
 *.obj
 *.out
-*.exe
-*.dll
-*.so
-*.a
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+julia-*/
+*.jl.cov
+*.jl.mem
 
 # Logs and temp files
 *.log
@@ -22,8 +18,7 @@ vendor/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
