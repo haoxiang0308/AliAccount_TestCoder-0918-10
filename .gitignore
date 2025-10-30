@@ -1,31 +1,3 @@
 ```
-# Compiled and build artifacts
-*.cm
-*.o
-*.obj
-*.out
-
-# Dependencies
-.opam/
-.dune/
-_jbuild/
-_build/
-
-# Logs and temp files
-*.log
 *.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OCaml specific
-*.annot
-*.cmt
-*.cmti
-*.cmi
-*.cmx
-*.exe
-*.byte
 ```
