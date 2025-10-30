@@ -1,4 +1,6 @@
 ```
-# Compiled and build artifacts
-*.fs
+# System files
+.adb
+
+# Preserve existing rules
 ```
