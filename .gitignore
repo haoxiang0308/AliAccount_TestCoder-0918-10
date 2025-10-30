@@ -1,56 +1,42 @@
-```
-# Dependencies
-node_modules/
+```yaml
+# Configuration files
+*.yaml
+*.yml
 
-# Build artifacts
-dist/
-build/
-target/
-
-# Package lock files
-package-lock.json
-yarn.lock
-
-# Environment files
+# Environment
 .env
 .env.local
 .env.*
-
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
 
 # Logs
 *.log
 
 # Temporary files
 *.tmp
+*.swp
+*.swo
 
-# Python artifacts (if any)
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
+target/
+.gradle/
+.cargo/
+.pip/
+.mypy_cache/
+.pytest_cache/
+.coverage
 coverage/
 htmlcov/
-.coverage
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
-.pytest_cache/
-
-# Git submodules
-submodules/
 
 # Compressed files
 *.zip
@@ -76,184 +62,20 @@ submodules/
 *.tar.xz
 *.tar.zst
 
-# Babel cache
-.cache/
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Vue specific
-.vuepress/dist/
-
-# Express related
-.nyc_output/
-coverage/
-
-# PostCSS
-postcss.config.js
-
-# Source maps
-*.map
-
-# Temporary build files
-tmp/
-temp/
-
-# Lock files
-*.lock
-
-# Local configuration
-config.local.*
-
-# Browser-sync
-.browser-sync/
-
-# Nuxt.js
-.nuxt/
-.output/
-
-# Next.js
-.next/
-out/
-
-# Gatsby
-.public/
-.cache/
-
-# Webpack
-webpack.config.js
-
-# Vite
-.vite/
-
-# Rollup
-.rollup.cache/
-
-# Grunt
-.grunt/
-
-# Gulp
-.gulp/
-
-# Bower
-bower_components/
-
-# Jspm
-jspm_packages/
-
-# Composer
-vendor/
-
-# Pipenv
-Pipfile.lock
-
-# Poetry
-poetry.lock
-
-# Conda
-environment.yml
-
-# Docker
-.dockerignore
-
-# Kubernetes
-.k8s/
-
-# Terraform
-.terraform/
-terraform.tfstate
-
-# Ansible
-.ansible/
-
-# Jenkins
-.jenkins/
-
-# Travis CI
-.travis.yml
-
-# CircleCI
-.circleci/
-
-# GitHub Actions
-.github/
-
-# GitLab CI
-.gitlab-ci.yml
-
-# Bitbucket Pipelines
-bitbucket-pipelines.yml
-
-# AWS
-.aws/
-
-# Azure
-.azure/
-
-# Google Cloud
-.gcloud/
-
-# Heroku
-Procfile
-
-# Netlify
-.netlify/
-
-# Vercel
-.vercel/
-
-# Railway
-.railway/
-
-# Railway
-.railwayignore
-
-# Railway
-.railway.json
-
-# Railway
-.railway.toml
-
-# Railway
-.railway.yaml
-
-# Railway
-.railway.yml
-
-# Railway
-.railway.env
-
-# Railway
-.railway.config.*
-
-# Railway
-.railway.secrets.*
-
-# Railway
-.railway.vars.*
-
-# Railway
-.railway.env.*
-
-# Railway
-.railway.config
-
-# Railway
-.railway.secrets
-
-# Railway
-.railway.vars
-
-# Railway
-.railway.env
-
-# Railway
-.railway.config.*
-
-# Railway
-.railway.secrets.*
-
-# Railway
-.railway.vars.*
-
-# Railway
-.railway.env.*
-
+# Compiled files
+*.pyc
+*.class
+*.o
+*.exe
+*.dll
+*.so
+*.a
+*.obj
+*.out
 ```
