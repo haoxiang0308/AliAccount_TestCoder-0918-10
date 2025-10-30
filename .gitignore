@@ -1,1 +1,9 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Ruby source file (.rb) which should not be ignored.
+```
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files
+config-*.json
+```
