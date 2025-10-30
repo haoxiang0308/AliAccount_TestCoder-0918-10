@@ -1,0 +1,18 @@
+[server]
+host = "localhost"
+port = 8080
+ssl = false
+timeout = 30
+
+[database]
+host = "db.example.com"
+port = 5432
+name = "myapp"
+user = "admin"
+password = "secret"
+ssl = true
+
+[logging]
+level = "info"
+format = "json"
+output = "stdout"
