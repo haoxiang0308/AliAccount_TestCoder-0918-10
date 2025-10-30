@@ -1,6 +1,4 @@
 ```
-# Generated from file changes
-*.json
-*.rs
-*.py
+# Compiled files
+*.cs
 ```
