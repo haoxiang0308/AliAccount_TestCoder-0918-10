@@ -1,18 +1,3 @@
 ```
-# Compiled and build artifacts
-*.pl~
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# Environment
-.env
-.env.local
-*.env.*
+variable_config_abc123.hcl
 ```
