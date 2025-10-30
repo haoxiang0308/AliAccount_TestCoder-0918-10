@@ -1,5 +1,14 @@
-(car.dart is a source file, so no .gitignore content needed)
+```
+# Gradle
+.gradle/
+build/
 
-```dart
+# Dependencies
+gradle-7.6/
 
+# Compressed files
+*.zip
+
+# Logs
+*.log
 ```
