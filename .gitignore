@@ -2,15 +2,12 @@
 # Compiled and build artifacts
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
 *.out
 
 # Dependencies
-.nimble/
-nimcache/
+.crystal/
+lib/
+deps/
 
 # Logs and temp files
 *.log
@@ -21,8 +18,7 @@ nimcache/
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-*.env.*
+# System files
+.DS_Store
+Thumbs.db
 ```
