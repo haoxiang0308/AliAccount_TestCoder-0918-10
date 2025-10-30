@@ -1,21 +1,14 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-**/.config
-**/Gemfile.lock
-**/vendor/bundle/
-**/vendor/cache/
-**/vendor/gems/
-**/vendor/ruby/
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
-**/vendor/bundle/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -30,22 +23,14 @@
 # Editors
 .vscode/
 .idea/
+
+# Backup and swap files
+*~
+*.bak
 *.swp
 *.swo
 
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Cache directories
-**/__pycache__/
-**/.pytest_cache/
-**/.mypy_cache/
-**/.gradle/
-target/
 ```
