@@ -1,1 +1,4 @@
-(random_groovy_interpolation.groovy is a source code file, so nothing needs to be ignored)
+```
+# Compiled and build artifacts
+*.cs
+```
