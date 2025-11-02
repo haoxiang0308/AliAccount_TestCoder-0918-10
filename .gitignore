@@ -1,8 +1,35 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-*.RData
-*.Rproj
+# Compiled files
+*.plc
+*.plx
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+node_modules/
+venv/
+.venv/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+.cargo/
 ```
