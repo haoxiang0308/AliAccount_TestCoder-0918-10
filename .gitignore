@@ -1,1 +1,18 @@
-Nothing should be ignored since only a source code file (.lua) was added.
+```
+# Compiled and build artifacts
+*.cr
+
+# Logs and temp files
+*.tmp
+*.log
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+```
