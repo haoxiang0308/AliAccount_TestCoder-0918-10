@@ -1,1 +1,51 @@
-Nothing to output - the added file 'UserInterface_12345.ts' is a source code file and should not be ignored.
+```
+# Compiled and build artifacts
+*.class
+*.o
+*.obj
+*.out
+
+# Dependencies
+lib/
+libs/
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Build tools
+target/
+build/
+dist/
+out/
+
+# Package management
+.gradle/
+.gradle/
+**/node_modules/
+**/venv/
+**/.venv/
+**/__pycache__/
+**/.mypy_cache/
+**/.pytest_cache/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+```
