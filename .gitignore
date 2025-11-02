@@ -1,8 +1,1 @@
-```
-# SQL files that might be generated or temporary
-*.sql
-
-# If these are build artifacts, ignore them
-20f633e2b7e59423.sql
-delete_old_records.sql
-```
+Nothing should be ignored in this case, as the added file `hello_world_12345.html` is a source code file (HTML) and not a build artifact, dependency, or temporary file. The change list contains only a source file, so no additional ignores are needed.
