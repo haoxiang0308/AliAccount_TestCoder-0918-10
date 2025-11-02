@@ -4,7 +4,6 @@
 __pycache__/
 *.o
 *.obj
-*.out
 
 # Dependencies
 .venv/
@@ -24,36 +23,4 @@ node_modules/
 # Editors
 .vscode/
 .idea/
-
-# Coverage
-.coverage
-coverage/
-htmlcov/
-
-# Python specific
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.Python
-*.so
-
-# Distribution / packaging
-.Python
-*.so
-.Python
-*.pyc
-__pycache__/
-*.pyo
-*.pyd
-.coverage
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-.tox/
-.coverage*
-coverage.xml
-*.cover
-.hypothesis/
-.DS_Store
 ```
