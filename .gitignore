@@ -1,58 +1,12 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.fst
-*.log
+# Temporary files and build artifacts
 *.tmp
-*.out
-*.bin
-*.obj
-*.o
-*.a
-*.so
-*.dll
-*.exe
-
-# Simulation and synthesis outputs
-sim/
-sim_*/
-syn/
-syn_*/
-work/
-work_*/
-
-# IDE and editor files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Logs and temp files
 *.log
-*.tmp
 
 # Environment files
 .env
 .env.local
 *.env.*
-
-# Coverage and test results
-coverage/
-htmlcov/
-*.coverage
-
-# Dependency directories
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-.julia/
-zig*/
-julia-*/
-target/
-.gradle/
 
 # System files
 .DS_Store
