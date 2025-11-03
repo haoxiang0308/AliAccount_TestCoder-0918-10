@@ -1,40 +1,14 @@
-```haskell
-# Compiled Haskell files
+```
+# Compiled and build artifacts
 *.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
+*.obj
+*.out
+find_max
 
-# Cabal and Stack build artifacts
-dist/
-dist-newstyle/
-.cabal-sandbox/
-cabal-dev/
-*.cabal.project.local
-cabal.project.local~
-.cabal/
-stack-work/
-
-# GHCi files
-.hi-boot
-.o-boot
-
-# Editor files
-*.swp
-*.swo
+# Logs and temp files
 *.tmp
-
-# Logs
 *.log
 
-# Environment files
-.env
-.env.local
-*.env.*
-
-# IDE files
-.vscode/
-.idea/
+# Output files
+output_*.txt
 ```
