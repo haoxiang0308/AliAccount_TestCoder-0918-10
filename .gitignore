@@ -2,7 +2,6 @@
 # Compiled and build artifacts
 *.class
 *.pyc
-__pycache__/
 *.o
 *.obj
 *.exe
@@ -15,45 +14,37 @@ __pycache__/
 node_modules/
 venv/
 .venv/
-.env
-.env.local
-*.env.*
+__pycache__/
+dist/
+build/
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
 
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
 
-# System files
+# System
 .DS_Store
 Thumbs.db
+*.tmp
 
 # Logs
 *.log
+
+# Environment
+.env
+.env.local
+*.env.*
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
-
-# Build directories
-dist/
-build/
-target/
-.gradle/
-
-# Python specific
-.mypy_cache/
-.pytest_cache/
-
-# Scala specific
-*.class
-*.jar
-lib_managed/
-project_target/
-target/
 
 # Compressed files
 *.zip
@@ -74,8 +65,4 @@ target/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
