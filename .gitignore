@@ -1,26 +1,5 @@
-# R-specific files
-*.Rproj.user/
-*.Rhistory
-*.RData
-.Rprofile
-.Renviron
-.Rbuildignore
-# Compiled files
-*.o
-*.so
-*.dll
-# Dependencies
-renv/
-packrat/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Editors
-.Rproj
-.Rproj.user/
-.vscode/
-.idea/
-# System files
-.DS_Store
-Thumbs.db
+(csv_summary_stats_8n3p2q9.R is a source file, not a build artifact or dependency, so no .gitignore rules needed)
+
+```text
+
+```
