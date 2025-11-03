@@ -1,1 +1,9 @@
-Nothing should be ignored since only a single Haskell source file was added and no build artifacts, dependencies, or temporary files are present in the changes.
+(manipulated_array_8987.txt is a generated/output file that should be ignored)
+
+```
+# Output files
+*.txt
+!README.txt
+!LICENSE
+!CHANGELOG
+```
