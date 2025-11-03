@@ -1,5 +1,45 @@
-# Configuration and system files
-*.env
-*.env.local
-*.env.*
-server_config_*.toml
+```
+# XML files (temporary/build artifacts)
+*.xml
+
+# Logs and temp files
+*.tmp
+*.log
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
+
+# Compiled files
+*.pyc
+*.class
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# System files
+.DS_Store
+Thumbs.db
+```
