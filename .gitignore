@@ -1,9 +1,4 @@
 ```
-# Temporary shell scripts
-*.sh
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
+# Docker compose files
+docker-compose-*.yml
 ```
