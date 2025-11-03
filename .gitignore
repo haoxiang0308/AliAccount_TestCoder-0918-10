@@ -1,28 +1,47 @@
-```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-*.exe
+```fsharp
+# Bytecode and compiled files
+*.fsi
 *.dll
-*.so
-*.a
+*.exe
+*.pdb
+*.optdata
+*.objdata
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
 
 # Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
+paket-files/
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
+
+# User-specific files
+.vs/
+*.userprefs
+
+# F# specific
+*.fsproj.user
+*.fsi
+*.fsscript
+*.fsx
+
+# Editor files
+.vscode/
+.idea/
 *.swp
 *.swo
 
@@ -31,40 +50,7 @@ target/
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
 ```
