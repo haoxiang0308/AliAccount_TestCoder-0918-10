@@ -1,4 +1,31 @@
 ```
-# XML files
-*.xml
+# R-specific files
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile.swp
+
+# Compiled and build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+.Rpackages/
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.Rprofile
+
+# Editors
+.Rproj
 ```
