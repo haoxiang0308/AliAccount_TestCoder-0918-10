@@ -1,14 +1,27 @@
 ```
-*.aux
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.f90~
+*.f90.o
+*.f90.obj
+
+# Dependencies
+build/
+dist/
+
+# Logs and temp files
 *.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
