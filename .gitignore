@@ -1,17 +1,18 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Compiled and build artifacts
-*.pyc
-__pycache__/
-
-# Environment
-.env
-.env.local
-*.env.*
 
 # Editors
 .vscode/
@@ -21,23 +22,17 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Coverage and testing
-.coverage
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage
 coverage/
 htmlcov/
+.coverage
 
-# Dependency directories
-node_modules/
-venv/
-.venv/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# Compressed files
+# Compression files
 *.zip
 *.gz
 *.tar
