@@ -1,28 +1,43 @@
-```bash
+```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
 *.o
 *.obj
-dist/
-build/
+*.out
+*.exe
+*.dll
+*.so
+*.a
 
 # Dependencies
-.venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
 venv/
-node_modules/
+.venv/
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Environment
-.env
-.env.local
-.env.*
+*.swo
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build directories
+build/
+dist/
+target/
 ```
