@@ -1,13 +1,1 @@
-```
-# Database files
-*.db
-
-# Python compiled files
-*.pyc
-__pycache__/
-
-# Environment files
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file 'dff_testbench.v' appears to be a source code file (likely Verilog) that should be tracked in version control.
