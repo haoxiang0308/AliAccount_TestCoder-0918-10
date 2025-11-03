@@ -1,4 +1,1 @@
-```
-# SQL query files
-*.sql
-```
+Nothing needs to be added to .gitignore for this change list. The only file added is `filterStrings.kt` which is a source code file and should not be ignored.
