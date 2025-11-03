@@ -3,15 +3,10 @@
 *.o
 *.obj
 *.out
-*.a
-*.so
-*.dll
-*.exe
 
 # Dependencies
-vendor/
-*.mod
-*.sum
+__pycache__/
+*.pyc
 
 # Logs and temp files
 *.log
@@ -22,14 +17,22 @@ vendor/
 .vscode/
 .idea/
 
-# Coverage
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Coverage reports
 coverage/
 htmlcov/
 *.coverage
-.coverage
 
-# Distribution
-dist/
+# Build directories
 build/
-bin/
+dist/
+target/
 ```
