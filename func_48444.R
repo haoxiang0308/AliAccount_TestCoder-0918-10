@@ -1,0 +1,1 @@
+std_dev <-  function (x)  {     sqrt(sum((x - mean(x))^2)/(length(x) - 1)) }
