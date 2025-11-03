@@ -1,13 +1,21 @@
 ```
-# GraphQL files
-*.graphql
-
 # Dependencies
 node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+dist/
+build/
+target/
+.gradle/
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+*.swo
 
 # Environment
 .env
@@ -18,44 +26,25 @@ node_modules/
 .vscode/
 .idea/
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-pip-log.txt
-pip-delete-this-directory.txt
-.tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
+# System
 .DS_Store
 Thumbs.db
 
-# Build artifacts
-dist/
-build/
-*.out
+# Compiled files
+*.pyc
+*.class
+*.o
 *.exe
 *.dll
 *.so
 *.a
-*.o
 *.obj
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+*.out
+
+# Coverage
+coverage/
 htmlcov/
-.coverage*
+.coverage
 
 # Compressed files
 *.zip
@@ -80,7 +69,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
-
-# Image files (not ignored as per rule)
-# *.png, *.jpg, *.jpeg, *.bmp, *.gif, *.webm are NOT ignored
 ```
