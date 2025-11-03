@@ -1,4 +1,41 @@
 ```
-# Compiled and build artifacts
-*.fs
+# Puppet-specific ignores
+*.pp.bak
+*.pp~
+*.rb.bak
+*.rb~
+
+# General ignores
+*.log
+*.tmp
+*.swp
+*~
+
+# Environment and dependency directories
+.venv/
+venv/
+env/
+node_modules/
+
+# Build artifacts
+build/
+dist/
+target/
+*.pyc
+__pycache__/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+.env.*
 ```
