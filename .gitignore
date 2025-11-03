@@ -1,8 +1,1 @@
-```
-# Temp files
-*.tmp
-*~
-
-# Build artifacts
-Makefile_*
-```
+*.thrift
