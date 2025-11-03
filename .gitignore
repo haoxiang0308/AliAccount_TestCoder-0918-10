@@ -1,5 +1,49 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Jenkins artifacts
+*.log
+*.tmp
+*~
+# Environment
+.env
+.env.local
+*.env.*
+# Dependencies
+node_modules/
+venv/
+.venv/
+.jenkins/
+# Build artifacts
+dist/
+build/
+target/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Java
+*.class
+*.jar
+# C/C++
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+# OS
+.DS_Store
+Thumbs.db
+# Coverage
+.coverage
+coverage/
+htmlcov/
+# Testing
+.pytest_cache/
+.mypy_cache/
 ```
