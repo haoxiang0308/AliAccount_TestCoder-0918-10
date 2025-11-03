@@ -1,39 +1,31 @@
-```
+```gitignore
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.m~
+*.o
+*.obj
+*.out
+
 # Dependencies
-node_modules/
-
-# Package lock file
-package-lock.json
-
-# Build artifacts
-dist/
-build/
-*.js.map
-
-# Environment
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Editor/IDE
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
+
+# Logs and temp files
+*.log
 *.tmp
 
-# Logs
-*.log
-
-# Coverage
-coverage/
-htmlcov/
-*.coverage
-
-# Test files
-*.test.js
-
-# System files
-.DS_Store
-Thumbs.db
+# Build and distribution
+dist/
+build/
+target/
 ```
