@@ -1,1 +1,9 @@
-Nothing should be ignored based on the provided file changes. The added file `find_email.pl` is a source code file (Perl script) and should not be ignored.
+```
+# Swap files and temporary data
+swap_data_*.txt
+*.tmp
+*.swp
+
+# If swap_template is a generated file, consider ignoring it
+# swap_template
+```
