@@ -1,8 +1,18 @@
 ```
-# R-specific files
-*.Rproj.user/
-.Rhistory
-.RData
-*.RData
-*.Rproj
+# GraphQL files - preserve existing rules
+*.graphql
+
+# If there are other common ignores needed for GraphQL projects
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+.vscode/
+.idea/
+coverage/
+htmlcov/
+*.tmp
+*.swp
 ```
