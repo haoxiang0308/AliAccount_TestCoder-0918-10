@@ -1,4 +1,9 @@
 ```
-# HCL files
-*.hcl
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files that might contain sensitive data
+*g0iR8e8K3AUMdUPn.ini
 ```
