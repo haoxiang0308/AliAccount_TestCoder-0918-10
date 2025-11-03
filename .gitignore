@@ -1,21 +1,14 @@
 ```
-# R-specific files
-*.RData
-*.Rhistory
-.Rproj.user/
-.Rprofile.swp
-
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.so
-*.dll
-*.exe
 
 # Dependencies
-.Rpackages/
-renv/
-packrat/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -23,9 +16,11 @@ packrat/
 *.swp
 
 # Environment
-.Renviron
-.Rprofile
+.env
+.env.local
+.env.*
 
 # Editors
-.Rproj
+.vscode/
+.idea/
 ```
