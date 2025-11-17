@@ -1,1 +1,19 @@
-Nothing to output - the file changes contain only source code (.java file) and no build artifacts, dependencies, or temp files that should be ignored.
+```
+# Temporary PHP files
+*.php~
+tmp.*.php
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+```
