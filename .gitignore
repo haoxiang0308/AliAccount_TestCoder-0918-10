@@ -1,19 +1,4 @@
 ```
-# Temporary PHP files
-*.php~
-tmp.*.php
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
+# Generated from file changes
+*.thrift
 ```
