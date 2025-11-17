@@ -1,39 +1,34 @@
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Dependencies
-node_modules/
-.venv/
-venv/
+```
+# Compiled and build artifacts
+*.pyc
 __pycache__/
-.mypy_cache/
-.pytest_cache/
-.julia/
-.zig/
-
-# Build artifacts
+*.o
+*.obj
 dist/
 build/
 target/
-*.pyc
 *.class
-*.o
-*.obj
 *.exe
 *.dll
 *.so
 *.a
 *.out
 
-# Logs and temporary files
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+*.env.*
+
+# Logs and temp files
 *.log
 *.tmp
 *.swp
 *.swo
 
-# Editor/IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
@@ -48,8 +43,23 @@ coverage/
 htmlcov/
 .coverage
 
-# Gradle
-.gradle/
+# Python specific
+*.pyc
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Node.js specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+*.min.js
+*.min.css
 
 # Compressed files
 *.zip
@@ -74,3 +84,4 @@ htmlcov/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+```
