@@ -1,0 +1,24 @@
+```
+# Compiled and build artifacts
+*.vcd
+*.fst
+*.raw
+*.log
+*.tmp
+
+# Simulation and synthesis outputs
+sim/
+syn/
+work/
+*.out
+*.bin
+*.bit
+*.sof
+*.pof
+*.jed
+*.svf
+
+# Tool-specific files
+.DS_Store
+Thumbs.db
+```
