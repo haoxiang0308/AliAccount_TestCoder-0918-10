@@ -1,1 +1,4 @@
-Nothing should be ignored based on the provided file changes. The added files (`angular-http-service.ts` and `o5bqvqykhwl9.ts`) are TypeScript source files, which should be tracked in version control.
+```
+# GraphQL files
+*.graphql
+```
