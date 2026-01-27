@@ -1,4 +1,40 @@
-```
-# Generated from file changes
-*.thrift
-```
+# Examples
+ebin/
+*.beam
+*.app
+*.ez
+
+# Dependencies
+deps/
+_build/
+
+# Logs
+*.log
+
+# Temporary files
+*~
+*.tmp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+cover/
+.coverage
+*.coverdata
+
+# Build artifacts
+rel/
+_output/
