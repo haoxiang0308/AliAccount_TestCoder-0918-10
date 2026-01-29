@@ -1,4 +1,475 @@
-```
-# Generated from file changes
-*.thrift
-```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+*.class
+*.dll
+*.so
+*.a
+*.out
+*.exe
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+.env
+.env.local
+.env.*
+
+# Build directories
+dist/
+build/
+target/
+.gradle/
+
+# Python specific
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+.Python
+*.so
+.coverage
+coverage/
+htmlcov/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+iTunes_Control/
+*.nfs
+*~
+.#*
+*#
+*.tmp
+*.temp
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Dart/Flutter specific
+.dart_tool/
+.packages
+.pub/
+build/
+*.g.dart
+*.freezed.dart
+*.config.dart
+
+# MyPy cache
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Test coverage
+.coverage
+coverage/
+htmlcov/
+.nyc_output/
+istanbul/
+*.lcov
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# IntelliJ IDEA
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Database
+*.db
+*.db-journal
+
+# OS X
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Icon?
+iTunes_Control/
+*.nfs
+*~
+.#*
+*#
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*:*
+*?
+
+# Linux
+*~
+
+# Backup files
+*.bak
+*.backup
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Package manager caches
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.sass-cache/
+.npm/
+.bower_cache/
+
+# Testing
+.rspec
+.churn.yml
+.simplecov
+.coveralls.yml
+
+# Distribution / packaging
+.Python
+*.so
+MANIFEST
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Configuration
+config/
+
+# Secrets
+secrets/
+secret/
+
+# Cache
+.cache/
+.cached/
+
+# Local configuration
+*.local
+.local/
+
+# Temporary
+tmp/
+temp/
+
+# Database
+db/
+database/
+
+# Assets
+assets/
+
+# Public
+public/
+
+# Static
+static/
+
+# Media
+media/
+
+# Uploads
+uploads/
+
+# Storage
+storage/
+
+# Sessions
+sessions/
+
+# Logs
+logs/
+
+# Cache
+cache/
+
+# Temp
+temp/
+tmp/
+
+# Old
+old/
+
+# Backup
+backup/
+backups/
+
+# Development
+dev/
+develop/
+
+# Production
+prod/
+production/
+
+# Staging
+stage/
+staging/
+
+# Test
+test/
+tests/
+spec/
+
+# Vendor
+vendor/
+third-party/
+
+# External
+external/
+
+# Lib
+lib/
+
+# Src
+src/
+
+# Bin
+bin/
+
+# Obj
+obj/
+
+# Out
+out/
+
+# Release
+release/
+
+# Debug
+debug/
+
+# Profile
+profile/
+
+# Coverage
+coverage/
+
+# Reports
+reports/
+
+# Artifacts
+artifacts/
+
+# Target
+target/
+
+# Build
+build/
+
+# Dist
+dist/
+
+# Deploy
+deploy/
+
+# Deployment
+deployment/
+
+# Config
+config/
+
+# Settings
+settings/
+
+# Env
+env/
+
+# Environment
+environment/
+
+# Docker
+.docker/
+docker-compose*.yml
+docker/
+
+# Kubernetes
+.kube/
+kubernetes/
+
+# CI/CD
+.github/
+.gitlab/
+.travis.yml
+.circleci/
+.jenkins/
+.drone.yml
+.semaphore/
+.codefresh/
+.azure-pipelines/
+.teamcity/
+
+# IDE
+.vscode/
+.idea/
+.eclipse/
+.netbeans/
+.sublime-project
+.sublime-workspace
+.project
+.classpath
+.settings/
+
+# Editor
+*.swp
+*.swo
+*~
+
+# Vim
+*.un~
+Session.vim
+.netrwhist
+*~
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Spacemacs
+.spacemacs.d/
+
+# Atom
+.atom/
+
+# Brackets
+.brackets/
+
+# CodeBlocks
+.cbProject
+.cbUserData
+
+# Dev-C++
+.dev
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~
+.project
+.cproject
+.settings/
+
+# NetBeans
+nbproject/
+build/
+dist/
+nbbuild/
+nbdist/
+.netbeans/
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.moc
+*.moc.cpp
+*.qm
+
+# Visual Studio
+*.VC.db
+*.VC.VC.opendb
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.VC.opendb
+*.VC.db
+*.ilk
+*.meta
+*.pidb
+*.svclog
+*.suo
+*.layout.cb
+*.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.VC.VC.opendb-shm
+*.VC.VC.opendb-wal
+[Error - File too long, truncating after line 100]
+
+.dart_tool/
+.packages
+.pub/
+build/
+*.g.dart
+*.freezed.dart
+*.config.dart
