@@ -1,23 +1,26 @@
 ```
-# Web artifacts
-*.html
+# JavaScript build artifacts
+*.js.map
+*.min.js
+bundle.js
+dist/
+build/
 
 # Dependencies
 node_modules/
 
+# Logs and temp files
+*.log
+*.tmp
+
 # Environment
 .env
 .env.local
-.env.*
+*.env.*
 
 # Editors
 .vscode/
 .idea/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
 
 # OS generated files
 .DS_Store
