@@ -1,5 +1,1 @@
-```
-# Configuration files
-*.yml
-*.yaml
-```
+Nothing should be ignored since only R source files (.R) were added without any build artifacts, dependencies, or temporary files.
